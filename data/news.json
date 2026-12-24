@@ -5,6 +5,13 @@
     "news": [
       {
         "type": "news",
+        "title": "12月24日13只股盘后交易额超500万元",
+        "url": "http://finance.eastmoney.com/a/202612243963394314.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "12月22日3582只股发生盘后交易，中际旭创、新易盛、九阳股份等盘后交易额居前",
         "url": "http://finance.eastmoney.com/a/202612223961263165.html",
         "publishedAt": "2026-12-22 16:06:00",
@@ -30,13 +37,6 @@
         "url": "http://finance.eastmoney.com/a/202612213960252226.html",
         "publishedAt": "2026-12-21 16:24:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "寒武纪：公司相关芯片支持超节点技术",
-        "url": "http://finance.eastmoney.com/a/202612173957935044.html",
-        "publishedAt": "2026-12-17 16:13:00",
-        "source": "人民财讯"
       }
     ]
   },
@@ -89,9 +89,9 @@
       },
       {
         "type": "news",
-        "title": "17股特大单净流入资金超2亿元",
-        "url": "http://finance.eastmoney.com/a/202612223961306547.html",
-        "publishedAt": "2026-12-22 16:59:00",
+        "title": "科创板百元股达74只，寒武纪股价最高",
+        "url": "http://finance.eastmoney.com/a/202612243963393558.html",
+        "publishedAt": "2026-12-24 16:38:00",
         "source": "证券时报网"
       }
     ]
@@ -126,13 +126,6 @@
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688802&announcementId=1225718627&orgId=9900063219&announcementTime=2026-12-11",
         "publishedAt": "2026-12-11",
         "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "首次公开发行部分限售股及部分战略配售限售股上市流通公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688802&announcementId=1225716339&orgId=9900063219&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
       }
     ],
     "news": [
@@ -166,10 +159,10 @@
       },
       {
         "type": "news",
-        "title": "沐曦股份拟回购不低于1亿元且不超过2亿元股份",
-        "url": "http://finance.eastmoney.com/a/202612163956977136.html",
-        "publishedAt": "2026-12-16 18:34:00",
-        "source": "财中社"
+        "title": "科创板百元股达74只，寒武纪股价最高",
+        "url": "http://finance.eastmoney.com/a/202612243963393558.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
       }
     ]
   },
@@ -297,6 +290,20 @@
     "announcements": [
       {
         "type": "announcement",
+        "title": "关于发行股份及支付现金购买资产并募集配套资金之向特定对象发行股票募集配套资金限售股上市流通的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688012&announcementId=1225743000&orgId=9900038991&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "中信证券股份有限公司关于中微半导体设备（上海）股份有限公司发行股份及支付现金购买资产并募集配套资金之向特定对象发行股票募集配套资金限售股上市流通的核查意见",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688012&announcementId=1225742998&orgId=9900038991&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
         "title": "关于发行股份及支付现金购买资产并募集配套资金之部分限售股上市流通的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688012&announcementId=1225719513&orgId=9900038991&announcementTime=2026-12-11",
         "publishedAt": "2026-12-11",
@@ -320,6 +327,20 @@
       },
       {
         "type": "news",
+        "title": "中微公司：515.68万股限售股将于2027年1月4日上市流通",
+        "url": "http://finance.eastmoney.com/a/202612243963424716.html",
+        "publishedAt": "2026-12-24 17:32:01",
+        "source": "财联社"
+      },
+      {
+        "type": "news",
+        "title": "中微公司：516万股定增限售股将于2027年1月4日上市流通",
+        "url": "http://finance.eastmoney.com/a/202612243963422949.html",
+        "publishedAt": "2026-12-24 17:25:52",
+        "source": "财中社"
+      },
+      {
+        "type": "news",
         "title": "强势股追踪 主力资金连续5日净流入91股",
         "url": "http://finance.eastmoney.com/a/202612213960270582.html",
         "publishedAt": "2026-12-21 16:53:00",
@@ -330,20 +351,6 @@
         "title": "12月21日20只股盘后交易额超500万元",
         "url": "http://finance.eastmoney.com/a/202612213960252226.html",
         "publishedAt": "2026-12-21 16:24:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "电子行业资金流出榜：东山精密、长鑫科技等净流出资金居前",
-        "url": "http://finance.eastmoney.com/a/202612233962364312.html",
-        "publishedAt": "2026-12-23 17:08:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "12月21日科创板主力资金净流出19.87亿元",
-        "url": "http://finance.eastmoney.com/a/202612213960270678.html",
-        "publishedAt": "2026-12-21 16:53:00",
         "source": "证券时报网"
       }
     ]
@@ -397,6 +404,20 @@
       },
       {
         "type": "news",
+        "title": "拓荆科技聘任赵曦为新任董事会秘书",
+        "url": "http://finance.eastmoney.com/a/202612243963214474.html",
+        "publishedAt": "2026-12-24 11:22:00",
+        "source": "财中社"
+      },
+      {
+        "type": "news",
+        "title": "科创板百元股达74只，寒武纪股价最高",
+        "url": "http://finance.eastmoney.com/a/202612243963393558.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "科创板百元股达73只，寒武纪股价最高",
         "url": "http://finance.eastmoney.com/a/202612233962349248.html",
         "publishedAt": "2026-12-23 16:52:00",
@@ -407,20 +428,6 @@
         "title": "今年以来定增累计募资5551.88亿元",
         "url": "http://finance.eastmoney.com/a/202612233962117087.html",
         "publishedAt": "2026-12-23 09:33:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "239只科创板股融资余额环比增加",
-        "url": "http://finance.eastmoney.com/a/202612213959997762.html",
-        "publishedAt": "2026-12-21 09:04:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "科创板平均股价40.45元，75股股价超百元",
-        "url": "http://finance.eastmoney.com/a/202612223961286491.html",
-        "publishedAt": "2026-12-22 16:28:00",
         "source": "证券时报网"
       }
     ]
@@ -495,10 +502,10 @@
       },
       {
         "type": "news",
-        "title": "688525，被基金买到“举牌线”！前三季度净利大增287倍",
-        "url": "http://finance.eastmoney.com/a/202612213960490747.html",
-        "publishedAt": "2026-12-22 01:31:00",
-        "source": "证券时报"
+        "title": "4只半导体股同日公告：获ETF继续加仓",
+        "url": "http://finance.eastmoney.com/a/202612243962950339.html",
+        "publishedAt": "2026-12-24 08:43:08",
+        "source": "21世纪经济报道"
       }
     ]
   },
@@ -544,6 +551,20 @@
     "news": [
       {
         "type": "news",
+        "title": "杠杆资金净买入居前的科创板股名单",
+        "url": "http://finance.eastmoney.com/a/202612243963159056.html",
+        "publishedAt": "2026-12-24 09:26:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
+        "title": "科创板百元股达74只，寒武纪股价最高",
+        "url": "http://finance.eastmoney.com/a/202612243963393558.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "科创板百元股达73只，寒武纪股价最高",
         "url": "http://finance.eastmoney.com/a/202612233962349248.html",
         "publishedAt": "2026-12-23 16:52:00",
@@ -562,26 +583,26 @@
         "url": "http://finance.eastmoney.com/a/202612223961087084.html",
         "publishedAt": "2026-12-22 09:35:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "科创板高价股排行榜",
-        "url": "http://finance.eastmoney.com/a/202612213960246277.html",
-        "publishedAt": "2026-12-21 16:24:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "百元股数量达148只 ，较上一日减少4只",
-        "url": "http://finance.eastmoney.com/a/202612233962348893.html",
-        "publishedAt": "2026-12-23 16:52:00",
-        "source": "证券时报网"
       }
     ]
   },
   "688498": {
     "name": "源杰科技",
     "announcements": [
+      {
+        "type": "announcement",
+        "title": "陕西源杰半导体科技股份有限公司2026年第四次临时股东会决议公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688498&announcementId=1225743614&orgId=9900052124&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "北京市金杜律师事务所关于陕西源杰半导体科技股份有限公司2026年第四次临时股东会之法律意见书",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688498&announcementId=1225743603&orgId=9900052124&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
       {
         "type": "announcement",
         "title": "陕西源杰半导体科技股份有限公司关于签订日常经营重大订单的公告",
@@ -601,20 +622,6 @@
         "title": "陕西源杰半导体科技股份有限公司2026年第四次临时股东会会议资料",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688498&announcementId=1225727608&orgId=9900052124&announcementTime=2026-12-16",
         "publishedAt": "2026-12-16",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "陕西源杰半导体科技股份有限公司关于签订日常经营重大订单的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688498&announcementId=1225727429&orgId=9900052124&announcementTime=2026-12-16",
-        "publishedAt": "2026-12-16",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "陕西源杰半导体科技股份有限公司关于2024年限制性股票激励计划首次授予部分第二个归属期归属结果公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688498&announcementId=1225720586&orgId=9900052124&announcementTime=2026-12-12",
-        "publishedAt": "2026-12-12",
         "source": "巨潮资讯"
       }
     ],
@@ -718,6 +725,20 @@
       {
         "type": "announcement",
         "title": "H股公告（翌日披露报表）",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300308&announcementId=1225742734&orgId=9900022016&announcementTime=2026-12-25 00:00:00",
+        "publishedAt": "2026-12-25 00:00:00",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "投资者关系活动记录表",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300308&announcementId=1225742057&orgId=9900022016&announcementTime=2026-12-24 07:40:28",
+        "publishedAt": "2026-12-24 07:40:28",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "H股公告（翌日披露报表）",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300308&announcementId=1225740694&orgId=9900022016&announcementTime=2026-12-24 00:00:00",
         "publishedAt": "2026-12-24 00:00:00",
         "source": "巨潮资讯"
@@ -734,20 +755,6 @@
         "title": "H股公告（翌日披露报表）",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300308&announcementId=1225735858&orgId=9900022016&announcementTime=2026-12-22 00:00:00",
         "publishedAt": "2026-12-22 00:00:00",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "H股公告（翌日披露报表）",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300308&announcementId=1225735099&orgId=9900022016&announcementTime=2026-12-19 00:00:00",
-        "publishedAt": "2026-12-19 00:00:00",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "H股公告（翌日披露报表）",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300308&announcementId=1225727684&orgId=9900022016&announcementTime=2026-12-16 00:00:00",
-        "publishedAt": "2026-12-16 00:00:00",
         "source": "巨潮资讯"
       }
     ],
@@ -859,9 +866,9 @@
       },
       {
         "type": "news",
-        "title": "12月22日3582只股发生盘后交易，中际旭创、新易盛、九阳股份等盘后交易额居前",
-        "url": "http://finance.eastmoney.com/a/202612223961263165.html",
-        "publishedAt": "2026-12-22 16:06:00",
+        "title": "12月24日13只股盘后交易额超500万元",
+        "url": "http://finance.eastmoney.com/a/202612243963394314.html",
+        "publishedAt": "2026-12-24 16:38:00",
         "source": "证券时报网"
       }
     ]
@@ -931,29 +938,7 @@
   },
   "300570": {
     "name": "太辰光",
-    "announcements": [
-      {
-        "type": "announcement",
-        "title": "关于独立董事辞职暨补选独立董事的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300570&announcementId=1225716740&orgId=9900028902&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "关于召开2026年第二次临时股东会的通知",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300570&announcementId=1225716739&orgId=9900028902&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "第六届董事会第四次会议决议公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300570&announcementId=1225716738&orgId=9900028902&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      }
-    ],
+    "announcements": [],
     "news": [
       {
         "type": "news",
@@ -998,6 +983,13 @@
     "news": [
       {
         "type": "news",
+        "title": "科创板百元股达74只，寒武纪股价最高",
+        "url": "http://finance.eastmoney.com/a/202612243963393558.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "科创板百元股达73只，寒武纪股价最高",
         "url": "http://finance.eastmoney.com/a/202612233962349248.html",
         "publishedAt": "2026-12-23 16:52:00",
@@ -1022,13 +1014,6 @@
         "title": "6只科创板个股主力资金净流入超亿元",
         "url": "http://finance.eastmoney.com/a/202612183959126147.html",
         "publishedAt": "2026-12-18 17:36:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "科创板高价股排行榜",
-        "url": "http://finance.eastmoney.com/a/202612213960246277.html",
-        "publishedAt": "2026-12-21 16:24:00",
         "source": "证券时报网"
       }
     ]
@@ -1097,20 +1082,6 @@
         "title": "关于新增回购专用证券账户的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002156&announcementId=1225720411&orgId=9900003427&announcementTime=2026-12-12",
         "publishedAt": "2026-12-12",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "国泰海通证券股份有限公司关于通富微电子股份有限公司与专业投资机构共同投资合伙企业暨关联交易的核查意见",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002156&announcementId=1225716856&orgId=9900003427&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "关于与专业投资机构共同投资合伙企业暨关联交易的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002156&announcementId=1225716855&orgId=9900003427&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
         "source": "巨潮资讯"
       }
     ],
@@ -1411,30 +1382,30 @@
       },
       {
         "type": "news",
+        "title": "杠杆资金大手笔加仓股名单",
+        "url": "http://finance.eastmoney.com/a/202612243963167982.html",
+        "publishedAt": "2026-12-24 09:36:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
+        "title": "融资客控盘比例超一成个股（附名单）",
+        "url": "http://finance.eastmoney.com/a/202612243963168271.html",
+        "publishedAt": "2026-12-24 09:36:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
+        "title": "百元股数量达152只 ，较上一日增加4只",
+        "url": "http://finance.eastmoney.com/a/202612243963395951.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "百元股数量达148只 ，较上一日减少4只",
         "url": "http://finance.eastmoney.com/a/202612233962348893.html",
         "publishedAt": "2026-12-23 16:52:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "12月15日盘后固定价格交易额8.74亿元",
-        "url": "http://finance.eastmoney.com/a/202612153955760552.html",
-        "publishedAt": "2026-12-15 16:04:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "佰维存储低PE 峰值利润能否穿越NAND周期",
-        "url": "http://finance.eastmoney.com/a/202612223961587755.html",
-        "publishedAt": "2026-12-22 22:49:14",
-        "source": "时代财经"
-      },
-      {
-        "type": "news",
-        "title": "AI PC概念下跌2.41%，主力资金净流出50股",
-        "url": "http://finance.eastmoney.com/a/202612183959090649.html",
-        "publishedAt": "2026-12-18 17:12:00",
         "source": "证券时报网"
       }
     ]
@@ -1532,23 +1503,23 @@
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688825&announcementId=1225729052&orgId=9920000008&announcementTime=2026-12-16",
         "publishedAt": "2026-12-16",
         "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "2026年第三次临时股东会决议公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688825&announcementId=1225717089&orgId=9920000008&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "上海市锦天城律师事务所关于长鑫科技集团股份有限公司2026年第三次临时股东会之法律意见书",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688825&announcementId=1225717085&orgId=9920000008&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
       }
     ],
     "news": [
+      {
+        "type": "news",
+        "title": "半导体指数终结连跌收涨1.01% 中美经贸休战延期成关键催化因素",
+        "url": "http://finance.eastmoney.com/a/202612243963500347.html",
+        "publishedAt": "2026-12-24 19:20:35",
+        "source": "中国经营报"
+      },
+      {
+        "type": "news",
+        "title": "12月24日13只股盘后交易额超500万元",
+        "url": "http://finance.eastmoney.com/a/202612243963394314.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
       {
         "type": "news",
         "title": "12月23日15只股盘后交易额超500万元",
@@ -1568,20 +1539,6 @@
         "title": "12月21日20只股盘后交易额超500万元",
         "url": "http://finance.eastmoney.com/a/202612213960252226.html",
         "publishedAt": "2026-12-21 16:24:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "电子行业资金流出榜：东山精密、长鑫科技等净流出资金居前",
-        "url": "http://finance.eastmoney.com/a/202612233962364312.html",
-        "publishedAt": "2026-12-23 17:08:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "13股特大单净流入资金超2亿元",
-        "url": "http://finance.eastmoney.com/a/202612233962361924.html",
-        "publishedAt": "2026-12-23 17:07:00",
         "source": "证券时报网"
       }
     ]
@@ -1678,27 +1635,6 @@
         "title": "江苏中天科技股份有限公司2026年第一次临时股东会会议资料",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600522&announcementId=1225733473&orgId=gssh0600522&announcementTime=2026-12-19",
         "publishedAt": "2026-12-19",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "江苏中天科技股份有限公司关于增加2026年度日常关联交易预计额度的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600522&announcementId=1225716969&orgId=gssh0600522&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "江苏中天科技股份有限公司职工代表大会关于公司2027年员工持股计划的决议公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600522&announcementId=1225716966&orgId=gssh0600522&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "江苏中天科技股份有限公司关于预计2027年度对外担保额度的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600522&announcementId=1225716960&orgId=gssh0600522&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
         "source": "巨潮资讯"
       }
     ],
@@ -2011,15 +1947,15 @@
       },
       {
         "type": "news",
-        "title": "30.04亿主力资金净流入，先进封装概念涨1.21%",
-        "url": "http://finance.eastmoney.com/a/202612153955807971.html",
+        "title": "存储芯片概念上涨1.27%，12股主力资金净流入超亿元",
+        "url": "http://finance.eastmoney.com/a/202612153955803553.html",
         "publishedAt": "2026-12-15 17:01:00",
         "source": "证券时报网"
       },
       {
         "type": "news",
-        "title": "存储芯片概念上涨1.27%，12股主力资金净流入超亿元",
-        "url": "http://finance.eastmoney.com/a/202612153955803553.html",
+        "title": "30.04亿主力资金净流入，先进封装概念涨1.21%",
+        "url": "http://finance.eastmoney.com/a/202612153955807971.html",
         "publishedAt": "2026-12-15 17:01:00",
         "source": "证券时报网"
       },
@@ -2036,6 +1972,13 @@
     "name": "昊华科技",
     "announcements": [],
     "news": [
+      {
+        "type": "news",
+        "title": "PVDF概念下跌1.79%，6股主力资金净流出超千万元",
+        "url": "http://finance.eastmoney.com/a/202612243963389677.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
       {
         "type": "news",
         "title": "单吨最高上调1万元 第三代制冷剂年末再掀提价潮",
@@ -2062,13 +2005,6 @@
         "title": "国产航母概念涨4.83%，主力资金净流入27股",
         "url": "http://finance.eastmoney.com/a/202612083950086154.html",
         "publishedAt": "2026-12-08 16:43:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "沪股通现身19只个股龙虎榜",
-        "url": "http://finance.eastmoney.com/a/202612043948061554.html",
-        "publishedAt": "2026-12-04 22:20:00",
         "source": "证券时报网"
       }
     ]
@@ -2192,17 +2128,17 @@
       },
       {
         "type": "news",
+        "title": "科创板百元股达74只，寒武纪股价最高",
+        "url": "http://finance.eastmoney.com/a/202612243963393558.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "南亚新材：子公司拟8.2亿元投建高性能覆铜板产业化项目",
         "url": "http://finance.eastmoney.com/a/202612153955854036.html",
         "publishedAt": "2026-12-15 17:50:53",
         "source": "财联社"
-      },
-      {
-        "type": "news",
-        "title": "科创板百元股达73只，寒武纪股价最高",
-        "url": "http://finance.eastmoney.com/a/202612233962349248.html",
-        "publishedAt": "2026-12-23 16:52:00",
-        "source": "证券时报网"
       }
     ]
   },
@@ -2352,6 +2288,13 @@
       {
         "type": "announcement",
         "title": "H股公告-翌日披露報表",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300476&announcementId=1225743847&orgId=9900024582&announcementTime=2026-12-24 19:12:10",
+        "publishedAt": "2026-12-24 19:12:10",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "H股公告-翌日披露報表",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300476&announcementId=1225741515&orgId=9900024582&announcementTime=2026-12-23 19:38:27",
         "publishedAt": "2026-12-23 19:38:27",
         "source": "巨潮资讯"
@@ -2374,13 +2317,6 @@
         "type": "announcement",
         "title": "H股公告-股息或分派",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300476&announcementId=1225728661&orgId=9900024582&announcementTime=2026-12-15 19:28:27",
-        "publishedAt": "2026-12-15 19:28:27",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "H股公告-翌日披露报表",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300476&announcementId=1225728660&orgId=9900024582&announcementTime=2026-12-15 19:28:27",
         "publishedAt": "2026-12-15 19:28:27",
         "source": "巨潮资讯"
       }
@@ -2520,6 +2456,13 @@
       },
       {
         "type": "news",
+        "title": "12月24日13只股盘后交易额超500万元",
+        "url": "http://finance.eastmoney.com/a/202612243963394314.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "2只个股大宗交易超5000万元",
         "url": "http://finance.eastmoney.com/a/202612233962578347.html",
         "publishedAt": "2026-12-23 21:34:00",
@@ -2530,13 +2473,6 @@
         "title": "PCB概念集体爆发！002384涨停，成交超120亿元",
         "url": "http://finance.eastmoney.com/a/202611113928329283.html",
         "publishedAt": "2026-11-11 14:12:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "12月23日15只股盘后交易额超500万元",
-        "url": "http://finance.eastmoney.com/a/202612233962324585.html",
-        "publishedAt": "2026-12-23 16:18:00",
         "source": "证券时报网"
       }
     ]
@@ -2826,6 +2762,13 @@
       {
         "type": "announcement",
         "title": "关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688549&announcementId=1225742441&orgId=9900052780&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688549&announcementId=1225733486&orgId=9900052780&announcementTime=2026-12-19",
         "publishedAt": "2026-12-19",
         "source": "巨潮资讯"
@@ -2848,13 +2791,6 @@
         "type": "announcement",
         "title": "第二届董事会第二十一次会议决议公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688549&announcementId=1225725594&orgId=9900052780&announcementTime=2026-12-15",
-        "publishedAt": "2026-12-15",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "国泰海通证券股份有限公司关于中巨芯科技股份有限公司使用部分超募资金以集中竞价交易方式回购股份方案的核查意见",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688549&announcementId=1225725593&orgId=9900052780&announcementTime=2026-12-15",
         "publishedAt": "2026-12-15",
         "source": "巨潮资讯"
       }
@@ -2883,17 +2819,17 @@
       },
       {
         "type": "news",
-        "title": "153家公司获机构调研（附名单）",
-        "url": "http://finance.eastmoney.com/a/202612233962119316.html",
-        "publishedAt": "2026-12-23 09:36:00",
+        "title": "154家公司获机构调研（附名单）",
+        "url": "http://finance.eastmoney.com/a/202612243963159275.html",
+        "publishedAt": "2026-12-24 09:26:00",
         "source": "证券时报网"
       },
       {
         "type": "news",
-        "title": "从745只到46只： 2026年科技股翻倍行情的潮起潮落",
-        "url": "http://finance.eastmoney.com/a/202612213960421772.html",
-        "publishedAt": "2026-12-21 20:21:48",
-        "source": "第一财经"
+        "title": "153家公司获机构调研（附名单）",
+        "url": "http://finance.eastmoney.com/a/202612233962119316.html",
+        "publishedAt": "2026-12-23 09:36:00",
+        "source": "证券时报网"
       }
     ]
   },
@@ -3306,6 +3242,13 @@
     "announcements": [
       {
         "type": "announcement",
+        "title": "澜起科技2023年、2024年限制性股票激励计划部分归属结果公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688008&announcementId=1225743615&orgId=9900039002&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
         "title": "H股公告-根据2026年H股激励计划授予股份奖励",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688008&announcementId=1225739413&orgId=9900039002&announcementTime=2026-12-23",
         "publishedAt": "2026-12-23",
@@ -3336,6 +3279,13 @@
     "news": [
       {
         "type": "news",
+        "title": "澜起科技完成131万股限制性股票过户登记",
+        "url": "http://finance.eastmoney.com/a/202612243963527372.html",
+        "publishedAt": "2026-12-24 19:31:00",
+        "source": "财中社"
+      },
+      {
+        "type": "news",
         "title": "澜起科技拟授出211万股H股股份奖励",
         "url": "http://finance.eastmoney.com/a/202612223961406248.html",
         "publishedAt": "2026-12-22 19:31:00",
@@ -3357,16 +3307,9 @@
       },
       {
         "type": "news",
-        "title": "科创板百元股达73只，寒武纪股价最高",
-        "url": "http://finance.eastmoney.com/a/202612233962349248.html",
-        "publishedAt": "2026-12-23 16:52:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "科创板平均股价40.45元，75股股价超百元",
-        "url": "http://finance.eastmoney.com/a/202612223961286491.html",
-        "publishedAt": "2026-12-22 16:28:00",
+        "title": "科创板百元股达74只，寒武纪股价最高",
+        "url": "http://finance.eastmoney.com/a/202612243963393558.html",
+        "publishedAt": "2026-12-24 16:38:00",
         "source": "证券时报网"
       }
     ]
@@ -3374,6 +3317,13 @@
   "603986": {
     "name": "兆易创新",
     "announcements": [
+      {
+        "type": "announcement",
+        "title": "兆易创新股东增持股份结果公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603986&announcementId=1225742650&orgId=9900026561&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
       {
         "type": "announcement",
         "title": "H股公告-翌日披露报表",
@@ -3399,6 +3349,20 @@
     "news": [
       {
         "type": "news",
+        "title": "9天买10亿元！603986，实控人完成增持",
+        "url": "http://finance.eastmoney.com/a/202612243963437559.html",
+        "publishedAt": "2026-12-24 17:42:31",
+        "source": "证券时报"
+      },
+      {
+        "type": "news",
+        "title": "仅9个交易日！603986，实控人增持10亿元",
+        "url": "http://finance.eastmoney.com/a/202612243963456975.html",
+        "publishedAt": "2026-12-24 18:23:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "今夜利好！朱一明，3天增持近3.8亿元！603986，最新公告",
         "url": "http://finance.eastmoney.com/a/202612163957062612.html",
         "publishedAt": "2026-12-16 20:14:00",
@@ -3416,20 +3380,6 @@
         "title": "全部注销！603986，已回购超13亿元！601127，已花近10亿元",
         "url": "http://finance.eastmoney.com/a/202611203936254428.html",
         "publishedAt": "2026-11-20 19:03:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "利好！603986，已回购超13亿元，将全部注销！多家龙头，最新公告",
-        "url": "http://finance.eastmoney.com/a/202611203936253195.html",
-        "publishedAt": "2026-11-20 19:08:27",
-        "source": "证券时报"
-      },
-      {
-        "type": "news",
-        "title": "12月23日15只股盘后交易额超500万元",
-        "url": "http://finance.eastmoney.com/a/202612233962324585.html",
-        "publishedAt": "2026-12-23 16:18:00",
         "source": "证券时报网"
       }
     ]
@@ -3660,15 +3610,7 @@
   },
   "002851": {
     "name": "麦格米特",
-    "announcements": [
-      {
-        "type": "announcement",
-        "title": "关于开设募集资金理财专户的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002851&announcementId=1225716197&orgId=9900023251&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      }
-    ],
+    "announcements": [],
     "news": [
       {
         "type": "news",
@@ -3686,6 +3628,13 @@
       },
       {
         "type": "news",
+        "title": "35.22亿主力资金净流入，新型工业化概念涨2.50%",
+        "url": "http://finance.eastmoney.com/a/202612243963399869.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "17股受融资客青睐，净买入超亿元",
         "url": "http://finance.eastmoney.com/a/202612153955541584.html",
         "publishedAt": "2026-12-15 09:31:00",
@@ -3697,13 +3646,6 @@
         "url": "http://finance.eastmoney.com/a/202612143954734067.html",
         "publishedAt": "2026-12-14 16:54:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "财中ETF风向标｜家居家电ETF华泰柏瑞512430今日涨1.90%，11月CPI同比上涨0.6%",
-        "url": "http://finance.eastmoney.com/a/202612103952290636.html",
-        "publishedAt": "2026-12-10 15:44:00",
-        "source": "财中社"
       }
     ]
   },
@@ -3726,6 +3668,13 @@
       }
     ],
     "news": [
+      {
+        "type": "news",
+        "title": "融资客控盘比例超一成个股（附名单）",
+        "url": "http://finance.eastmoney.com/a/202612243963168271.html",
+        "publishedAt": "2026-12-24 09:36:00",
+        "source": "证券时报网"
+      },
       {
         "type": "news",
         "title": "融资客控盘比例超一成个股（附名单）",
@@ -3752,13 +3701,6 @@
         "title": "抽水蓄能概念涨2.03%，主力资金净流入这些股",
         "url": "http://finance.eastmoney.com/a/202612143954744476.html",
         "publishedAt": "2026-12-14 17:05:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "融资客控盘比例超一成个股（附名单）",
-        "url": "http://finance.eastmoney.com/a/202612163956680279.html",
-        "publishedAt": "2026-12-16 09:40:00",
         "source": "证券时报网"
       }
     ]
@@ -3840,23 +3782,23 @@
       },
       {
         "type": "news",
+        "title": "工业母机概念涨3.04%，主力资金净流入65股",
+        "url": "http://finance.eastmoney.com/a/202612243963394159.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
+        "title": "减速器概念涨4.91%，主力资金净流入这些股",
+        "url": "http://finance.eastmoney.com/a/202612243963390078.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "富士康概念下跌4.25%，主力资金净流出87股",
         "url": "http://finance.eastmoney.com/a/202612233962350938.html",
         "publishedAt": "2026-12-23 16:52:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "光纤概念下跌4.40%，24股主力资金净流出超亿元",
-        "url": "http://finance.eastmoney.com/a/202612223961287877.html",
-        "publishedAt": "2026-12-22 16:32:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "机械设备行业资金流出榜：宇树科技-W等13股净流出资金超亿元",
-        "url": "http://finance.eastmoney.com/a/202612183959093644.html",
-        "publishedAt": "2026-12-18 17:13:00",
         "source": "证券时报网"
       }
     ]
@@ -4044,15 +3986,7 @@
   },
   "000400": {
     "name": "许继电气",
-    "announcements": [
-      {
-        "type": "announcement",
-        "title": "关于变更签字注册会计师的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000400&announcementId=1225716181&orgId=gssz0000400&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      }
-    ],
+    "announcements": [],
     "news": [
       {
         "type": "news",
@@ -4093,15 +4027,7 @@
   },
   "002222": {
     "name": "福晶科技",
-    "announcements": [
-      {
-        "type": "announcement",
-        "title": "2026年前三季度权益分派实施公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002222&announcementId=1225716854&orgId=9900004361&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      }
-    ],
+    "announcements": [],
     "news": [
       {
         "type": "news",
@@ -4205,43 +4131,7 @@
   },
   "300442": {
     "name": "润泽科技",
-    "announcements": [
-      {
-        "type": "announcement",
-        "title": "关于续聘公司2026年度审计机构的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300442&announcementId=1225717138&orgId=9900023826&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "对外担保管理制度（2026年12月修订）",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300442&announcementId=1225717137&orgId=9900023826&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "关于修订部分公司制度的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300442&announcementId=1225717136&orgId=9900023826&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "对外提供财务资助管理制度（2026年12月修订）",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300442&announcementId=1225717135&orgId=9900023826&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "董事及高级管理人员离职管理制度（2026年12月修订）",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300442&announcementId=1225717134&orgId=9900023826&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      }
-    ],
+    "announcements": [],
     "news": [
       {
         "type": "news",
@@ -4285,6 +4175,13 @@
     "announcements": [
       {
         "type": "announcement",
+        "title": "关于公司为全资子公司提供担保的进展公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300857&announcementId=1225742224&orgId=9900039793&announcementTime=2026-12-24 15:48:09",
+        "publishedAt": "2026-12-24 15:48:09",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
         "title": "关于公司2027年度日常关联交易预计的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300857&announcementId=1225740003&orgId=9900039793&announcementTime=2026-12-24 00:00:00",
         "publishedAt": "2026-12-24 00:00:00",
@@ -4309,13 +4206,6 @@
         "title": "第四届董事会第二十四次会议决议公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300857&announcementId=1225740000&orgId=9900039793&announcementTime=2026-12-24 00:00:00",
         "publishedAt": "2026-12-24 00:00:00",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "关于向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300857&announcementId=1225735500&orgId=9900039793&announcementTime=2026-12-21 00:00:00",
-        "publishedAt": "2026-12-21 00:00:00",
         "source": "巨潮资讯"
       }
     ],
@@ -4350,24 +4240,16 @@
       },
       {
         "type": "news",
-        "title": "百元股数量达148只 ，较上一日减少4只",
-        "url": "http://finance.eastmoney.com/a/202612233962348893.html",
-        "publishedAt": "2026-12-23 16:52:00",
+        "title": "百元股数量达152只 ，较上一日增加4只",
+        "url": "http://finance.eastmoney.com/a/202612243963395951.html",
+        "publishedAt": "2026-12-24 16:38:00",
         "source": "证券时报网"
       }
     ]
   },
   "601138": {
     "name": "工业富联",
-    "announcements": [
-      {
-        "type": "announcement",
-        "title": "富士康工业互联网股份有限公司关于与鼎捷数智部分股东续签一致行动协议的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=601138&announcementId=1225716555&orgId=9900036731&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      }
-    ],
+    "announcements": [],
     "news": [
       {
         "type": "news",
@@ -4481,6 +4363,13 @@
     "announcements": [
       {
         "type": "announcement",
+        "title": "关于部分股票期权注销完成的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002475&announcementId=1225743451&orgId=9900014448&announcementTime=2026-12-25 00:00:00",
+        "publishedAt": "2026-12-25 00:00:00",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
         "title": "H股公告-有关收购非全资子公司股权之关连交易",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002475&announcementId=1225732929&orgId=9900014448&announcementTime=2026-12-18 07:49:31",
         "publishedAt": "2026-12-18 07:49:31",
@@ -4504,13 +4393,6 @@
         "type": "announcement",
         "title": "关于公司向银行申请综合授信额度的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002475&announcementId=1225732571&orgId=9900014448&announcementTime=2026-12-18 00:00:00",
-        "publishedAt": "2026-12-18 00:00:00",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "北京市汉坤（深圳）律师事务所关于立讯精密工业股份有限公司2022年股票期权激励计划注销部分股票期权的法律意见书",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002475&announcementId=1225732570&orgId=9900014448&announcementTime=2026-12-18 00:00:00",
         "publishedAt": "2026-12-18 00:00:00",
         "source": "巨潮资讯"
       }
@@ -4558,6 +4440,20 @@
     "announcements": [
       {
         "type": "announcement",
+        "title": "关于为子公司提供担保的进展公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002600&announcementId=1225742200&orgId=9900020848&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "关于召开2027年第一次临时股东会的通知",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002600&announcementId=1225742199&orgId=9900020848&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
         "title": "北京市嘉源律师事务所关于广东领益智造股份有限公司2026年第二次临时股东会的法律意见书",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002600&announcementId=1225739037&orgId=9900020848&announcementTime=2026-12-23",
         "publishedAt": "2026-12-23",
@@ -4575,20 +4471,6 @@
         "title": "H股公告：翌日披露报表",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002600&announcementId=1225736597&orgId=9900020848&announcementTime=2026-12-22",
         "publishedAt": "2026-12-22",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "H股公告：翌日披露报表",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002600&announcementId=1225734161&orgId=9900020848&announcementTime=2026-12-19",
-        "publishedAt": "2026-12-19",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "H股公告：翌日披露报表",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002600&announcementId=1225732121&orgId=9900020848&announcementTime=2026-12-18",
-        "publishedAt": "2026-12-18",
         "source": "巨潮资讯"
       }
     ],
@@ -4635,6 +4517,13 @@
     "announcements": [
       {
         "type": "announcement",
+        "title": "中国国际金融股份有限公司关于深圳市长盈精密技术股份有限公司2026年度持续督导培训情况的报告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300115&announcementId=1225742408&orgId=9900013488&announcementTime=2026-12-24 16:26:09",
+        "publishedAt": "2026-12-24 16:26:09",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
         "title": "关于为子公司融资提供担保的进展公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300115&announcementId=1225740220&orgId=9900013488&announcementTime=2026-12-23 16:58:27",
         "publishedAt": "2026-12-23 16:58:27",
@@ -4658,13 +4547,6 @@
         "type": "announcement",
         "title": "关于核销坏账的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300115&announcementId=1225723903&orgId=9900013488&announcementTime=2026-12-15 00:00:00",
-        "publishedAt": "2026-12-15 00:00:00",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "关于公司高级管理人员辞职的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300115&announcementId=1225723902&orgId=9900013488&announcementTime=2026-12-15 00:00:00",
         "publishedAt": "2026-12-15 00:00:00",
         "source": "巨潮资讯"
       }
@@ -4693,15 +4575,15 @@
       },
       {
         "type": "news",
-        "title": "铜缆高速连接概念下跌4.48%，8股主力资金净流出超亿元",
-        "url": "http://finance.eastmoney.com/a/202612233962347731.html",
-        "publishedAt": "2026-12-23 16:52:00",
+        "title": "PEEK材料概念涨2.40%，主力资金净流入20股",
+        "url": "http://finance.eastmoney.com/a/202612243963393215.html",
+        "publishedAt": "2026-12-24 16:38:00",
         "source": "证券时报网"
       },
       {
         "type": "news",
-        "title": "MR(混合现实)概念下跌4.27%，主力资金净流出54股",
-        "url": "http://finance.eastmoney.com/a/202612233962350855.html",
+        "title": "铜缆高速连接概念下跌4.48%，8股主力资金净流出超亿元",
+        "url": "http://finance.eastmoney.com/a/202612233962347731.html",
         "publishedAt": "2026-12-23 16:52:00",
         "source": "证券时报网"
       }
@@ -4790,6 +4672,13 @@
     "news": [
       {
         "type": "news",
+        "title": "一体化压铸概念上涨2.41%，9股主力资金净流入超千万元",
+        "url": "http://finance.eastmoney.com/a/202612243963393442.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "汽车行业资金流入榜：襄阳轴承等7股净流入资金超5000万元",
         "url": "http://finance.eastmoney.com/a/202612223961306653.html",
         "publishedAt": "2026-12-22 16:59:00",
@@ -4815,13 +4704,6 @@
         "url": "http://finance.eastmoney.com/a/202612213960008351.html",
         "publishedAt": "2026-12-21 09:29:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "强势股追踪 主力资金连续5日净流入119股",
-        "url": "http://finance.eastmoney.com/a/202612153955843526.html",
-        "publishedAt": "2026-12-15 17:38:00",
-        "source": "证券时报网"
       }
     ]
   },
@@ -4837,6 +4719,13 @@
       }
     ],
     "news": [
+      {
+        "type": "news",
+        "title": "双环传动002472龙虎榜数据(12-24",
+        "url": "http://finance.eastmoney.com/a/202612243963377029.html",
+        "publishedAt": "2026-12-24 16:26:59",
+        "source": "东方财富Choice数据"
+      },
       {
         "type": "news",
         "title": "双环传动002472龙虎榜数据(12-16)",
@@ -4864,13 +4753,6 @@
         "url": "http://finance.eastmoney.com/a/202612133954278929.html",
         "publishedAt": "2026-12-13 09:03:00",
         "source": "华夏时报"
-      },
-      {
-        "type": "news",
-        "title": "走势稳健，002472，特斯拉+机器人概念，热度第一！机构多次调研股曝光",
-        "url": "http://finance.eastmoney.com/a/202612133954275384.html",
-        "publishedAt": "2026-12-13 08:18:00",
-        "source": "数据宝"
       }
     ]
   },
@@ -4908,9 +4790,9 @@
       },
       {
         "type": "news",
-        "title": "65股每笔成交量增长超50%",
-        "url": "http://finance.eastmoney.com/a/202612233962578653.html",
-        "publishedAt": "2026-12-23 21:34:00",
+        "title": "56只A股筹码大换手（12月24日）",
+        "url": "http://finance.eastmoney.com/a/202612243963392638.html",
+        "publishedAt": "2026-12-24 16:38:00",
         "source": "证券时报网"
       }
     ]
@@ -4918,6 +4800,20 @@
   "002138": {
     "name": "顺络电子",
     "announcements": [
+      {
+        "type": "announcement",
+        "title": "关于董事长部分股份质押与解除质押的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002138&announcementId=1225743233&orgId=9900003163&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "关于全资子公司竞得土地使用权并签署成交确认书的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002138&announcementId=1225743232&orgId=9900003163&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
       {
         "type": "announcement",
         "title": "关于为控股公司提供担保的进展情况公告",
@@ -4938,23 +4834,30 @@
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002138&announcementId=1225730475&orgId=9900003163&announcementTime=2026-12-17",
         "publishedAt": "2026-12-17",
         "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "北京市万商天勤律师事务所关于深圳顺络电子股份有限公司二O二六年第二次临时股东会的法律意见书",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002138&announcementId=1225730474&orgId=9900003163&announcementTime=2026-12-17",
-        "publishedAt": "2026-12-17",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "2026年第二次临时股东会决议公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002138&announcementId=1225730473&orgId=9900003163&announcementTime=2026-12-17",
-        "publishedAt": "2026-12-17",
-        "source": "巨潮资讯"
       }
     ],
     "news": [
+      {
+        "type": "news",
+        "title": "顺络电子董事长袁金钰及其一致行动人超六成持股被质押",
+        "url": "http://finance.eastmoney.com/a/202612243963449487.html",
+        "publishedAt": "2026-12-24 18:21:00",
+        "source": "财中社"
+      },
+      {
+        "type": "news",
+        "title": "顺络电子全资子公司以约4065万元竞得斗门工厂项目用地",
+        "url": "http://finance.eastmoney.com/a/202612243963449363.html",
+        "publishedAt": "2026-12-24 18:21:00",
+        "source": "财中社"
+      },
+      {
+        "type": "news",
+        "title": "顺络电子董事长质押380万股用于资金周转，超六成持股被质押，公司近半年来股价累计跌48%",
+        "url": "http://finance.eastmoney.com/a/202612243963684040.html",
+        "publishedAt": "2026-12-24 23:14:45",
+        "source": "深圳商报·读创"
+      },
       {
         "type": "news",
         "title": "顺络电子：恒顺通近7成持股被质押",
@@ -4968,27 +4871,6 @@
         "url": "http://finance.eastmoney.com/a/202612233962350475.html",
         "publishedAt": "2026-12-23 16:52:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "顺络电子：IoT业务目前进展顺利 产品推广及市场推进持续进行中",
-        "url": "http://finance.eastmoney.com/a/202612103952075147.html",
-        "publishedAt": "2026-12-10 09:15:00",
-        "source": "人民财讯"
-      },
-      {
-        "type": "news",
-        "title": "13.41亿主力资金净流入，移动支付概念涨2.12%",
-        "url": "http://finance.eastmoney.com/a/202612173958007321.html",
-        "publishedAt": "2026-12-17 17:42:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "共封装光学(CPO)概念下跌4.49%，主力资金净流出184股",
-        "url": "http://finance.eastmoney.com/a/202612223961308294.html",
-        "publishedAt": "2026-12-22 16:32:00",
-        "source": "证券时报网"
       }
     ]
   },
@@ -4996,6 +4878,13 @@
     "name": "法拉电子",
     "announcements": [],
     "news": [
+      {
+        "type": "news",
+        "title": "百元股数量达152只 ，较上一日增加4只",
+        "url": "http://finance.eastmoney.com/a/202612243963395951.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
       {
         "type": "news",
         "title": "百元股数量达148只 ，较上一日减少4只",
@@ -5023,13 +4912,6 @@
         "url": "http://finance.eastmoney.com/a/202612143954744389.html",
         "publishedAt": "2026-12-14 17:05:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "深沪北百元股数量达152只，科创板股票占49.34%",
-        "url": "http://finance.eastmoney.com/a/202612183959100597.html",
-        "publishedAt": "2026-12-18 17:12:00",
-        "source": "证券时报网"
       }
     ]
   },
@@ -5039,37 +4921,37 @@
     "news": [
       {
         "type": "news",
-        "title": "3只科创板个股主力资金净流入超亿元",
-        "url": "http://finance.eastmoney.com/a/202612223961308894.html",
-        "publishedAt": "2026-12-22 16:59:00",
+        "title": "自动化设备概念强势拉升，2026年工控自动化行业整体处于弱复苏阶段|异动情报",
+        "url": "http://finance.eastmoney.com/a/202612243963207117.html",
+        "publishedAt": "2026-12-24 11:05:19",
+        "source": "21世纪经济报道"
+      },
+      {
+        "type": "news",
+        "title": "机器人概念放量上涨 301160、301261、301550均20cm涨停",
+        "url": "http://finance.eastmoney.com/a/202612243963499310.html",
+        "publishedAt": "2026-12-24 19:13:11",
+        "source": "中国经营报"
+      },
+      {
+        "type": "news",
+        "title": "今日536只个股突破五日均线",
+        "url": "http://finance.eastmoney.com/a/202612243963304123.html",
+        "publishedAt": "2026-12-24 14:29:00",
         "source": "证券时报网"
       },
       {
         "type": "news",
-        "title": "机械设备行业12月23日资金流向日报",
-        "url": "http://finance.eastmoney.com/a/202612233962363366.html",
-        "publishedAt": "2026-12-23 17:08:00",
+        "title": "485只股短线走稳 站上五日均线",
+        "url": "http://finance.eastmoney.com/a/202612243963210355.html",
+        "publishedAt": "2026-12-24 11:09:00",
         "source": "证券时报网"
       },
       {
         "type": "news",
-        "title": "12月21日科创板主力资金净流出19.87亿元",
-        "url": "http://finance.eastmoney.com/a/202612213960270678.html",
-        "publishedAt": "2026-12-21 16:53:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "37只科创板股获融资净买入超1000万元",
-        "url": "http://finance.eastmoney.com/a/202612233962119524.html",
-        "publishedAt": "2026-12-23 09:36:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "科创板股融资融券余额每日变动（12月21日）",
-        "url": "http://finance.eastmoney.com/a/202612223961087215.html",
-        "publishedAt": "2026-12-22 09:35:00",
+        "title": "今日盘中突破半年线个股",
+        "url": "http://finance.eastmoney.com/a/202612243963304273.html",
+        "publishedAt": "2026-12-24 14:29:00",
         "source": "证券时报网"
       }
     ]
@@ -5123,9 +5005,9 @@
       },
       {
         "type": "news",
-        "title": "强势股追踪 主力资金连续5日净流入104股",
-        "url": "http://finance.eastmoney.com/a/202612173958007833.html",
-        "publishedAt": "2026-12-17 17:42:00",
+        "title": "减速器概念涨4.91%，主力资金净流入这些股",
+        "url": "http://finance.eastmoney.com/a/202612243963390078.html",
+        "publishedAt": "2026-12-24 16:38:00",
         "source": "证券时报网"
       }
     ]
@@ -5152,20 +5034,6 @@
         "title": "柯力传感2026年第二次临时股东会会议资料",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603662&announcementId=1225733063&orgId=9900035557&announcementTime=2026-12-19",
         "publishedAt": "2026-12-19",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "独立董事候选人声明与承诺（俞雅乖）",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603662&announcementId=1225716968&orgId=9900035557&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "独立董事提名人声明与承诺（张保柱）",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603662&announcementId=1225716964&orgId=9900035557&announcementTime=2026-12-10",
-        "publishedAt": "2026-12-10",
         "source": "巨潮资讯"
       }
     ],
@@ -5249,6 +5117,27 @@
     "news": [
       {
         "type": "news",
+        "title": "减速器概念涨4.91%，主力资金净流入这些股",
+        "url": "http://finance.eastmoney.com/a/202612243963390078.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
+        "title": "35.22亿主力资金净流入，新型工业化概念涨2.50%",
+        "url": "http://finance.eastmoney.com/a/202612243963399869.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
+        "title": "人形机器人概念涨3.30%，主力资金净流入这些股",
+        "url": "http://finance.eastmoney.com/a/202612243963395828.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "15.43亿主力资金净流入，减速器概念涨1.44%",
         "url": "http://finance.eastmoney.com/a/202612153955805483.html",
         "publishedAt": "2026-12-15 17:01:00",
@@ -5260,27 +5149,6 @@
         "url": "http://finance.eastmoney.com/a/202612163957015939.html",
         "publishedAt": "2026-12-16 19:40:56",
         "source": "时代周报"
-      },
-      {
-        "type": "news",
-        "title": "机构风向标 | 中大力德0028962026年三季度已披露持仓机构仅9家",
-        "url": "http://finance.eastmoney.com/a/202610273909250813.html",
-        "publishedAt": "2026-10-27 09:18:18",
-        "source": "界面新闻"
-      },
-      {
-        "type": "news",
-        "title": "减速器概念涨5.09%，主力资金净流入93股",
-        "url": "http://finance.eastmoney.com/a/202612083950082094.html",
-        "publishedAt": "2026-12-08 16:43:00",
-        "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "人形机器人概念涨1.11%，主力资金净流入246股",
-        "url": "http://finance.eastmoney.com/a/202612153955804576.html",
-        "publishedAt": "2026-12-15 17:01:00",
-        "source": "证券时报网"
       }
     ]
   },
@@ -5347,17 +5215,17 @@
       },
       {
         "type": "news",
+        "title": "减速器概念涨4.91%，主力资金净流入这些股",
+        "url": "http://finance.eastmoney.com/a/202612243963390078.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "突发！300660，实控人被证监会立案",
         "url": "http://finance.eastmoney.com/a/202611043922140148.html",
         "publishedAt": "2026-11-04 20:05:32",
         "source": "证券时报"
-      },
-      {
-        "type": "news",
-        "title": "300660、920593同时宣布：实控人被立案！",
-        "url": "http://finance.eastmoney.com/a/202611043922321066.html",
-        "publishedAt": "2026-11-04 23:02:26",
-        "source": "中国基金报"
       }
     ]
   },
@@ -5371,13 +5239,6 @@
         "url": "http://finance.eastmoney.com/a/202611273941508530.html",
         "publishedAt": "2026-11-27 10:09:26",
         "source": "第一财经"
-      },
-      {
-        "type": "news",
-        "title": "农产品 | 生猪短期供应再偏松 继续关注库存变化以及资金情绪选择",
-        "url": "http://finance.eastmoney.com/a/202612093950972283.html",
-        "publishedAt": "2026-12-09 10:14:18",
-        "source": "永安期货"
       },
       {
         "type": "news",
@@ -5399,6 +5260,13 @@
         "url": "http://finance.eastmoney.com/a/202611263940554467.html",
         "publishedAt": "2026-11-26 10:09:05",
         "source": "界面新闻"
+      },
+      {
+        "type": "news",
+        "title": "阿里巴巴：建议分拆平头哥于港交所主板独立上市",
+        "url": "http://finance.eastmoney.com/a/202611103927618330.html",
+        "publishedAt": "2026-11-10 21:53:00",
+        "source": "央广财经"
       }
     ]
   },
@@ -5448,6 +5316,13 @@
     "announcements": [
       {
         "type": "announcement",
+        "title": "关于控股股东无偿捐赠部分公司股份的进展公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300750&announcementId=1225743185&orgId=GD165627&announcementTime=2026-12-24 17:42:08",
+        "publishedAt": "2026-12-24 17:42:08",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
         "title": "关于2021年股票期权与限制性股票激励计划部分股票期权注销完成的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300750&announcementId=1225740592&orgId=GD165627&announcementTime=2026-12-23 17:40:28",
         "publishedAt": "2026-12-23 17:40:28",
@@ -5471,13 +5346,6 @@
         "type": "announcement",
         "title": "关于注销部分已授予尚未行权的股票期权的公告",
         "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300750&announcementId=1225732431&orgId=GD165627&announcementTime=2026-12-17 19:06:30",
-        "publishedAt": "2026-12-17 19:06:30",
-        "source": "巨潮资讯"
-      },
-      {
-        "type": "announcement",
-        "title": "关于参股公司股权重组暨关联交易的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300750&announcementId=1225732429&orgId=GD165627&announcementTime=2026-12-17 19:06:30",
         "publishedAt": "2026-12-17 19:06:30",
         "source": "巨潮资讯"
       }
@@ -5506,31 +5374,23 @@
       },
       {
         "type": "news",
+        "title": "宁德时代：控股股东向上海交大教育基金会捐赠150万股完成过户",
+        "url": "http://finance.eastmoney.com/a/202612243963440220.html",
+        "publishedAt": "2026-12-24 17:44:56",
+        "source": "财联社"
+      },
+      {
+        "type": "news",
         "title": "2只个股大宗交易超5000万元",
         "url": "http://finance.eastmoney.com/a/202612233962578347.html",
         "publishedAt": "2026-12-23 21:34:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "宁德时代：第二期员工持股计划完成非交易过户642万股",
-        "url": "http://finance.eastmoney.com/a/202612213960435067.html",
-        "publishedAt": "2026-12-21 20:28:00",
-        "source": "财中社"
       }
     ]
   },
   "300274": {
     "name": "阳光电源",
-    "announcements": [
-      {
-        "type": "announcement",
-        "title": "关于控股股东部分股份解除质押及质押的公告",
-        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300274&announcementId=1225718444&orgId=9900021300&announcementTime=2026-12-10 17:46:07",
-        "publishedAt": "2026-12-10 17:46:07",
-        "source": "巨潮资讯"
-      }
-    ],
+    "announcements": [],
     "news": [
       {
         "type": "news",
@@ -5555,16 +5415,16 @@
       },
       {
         "type": "news",
-        "title": "16股特大单净流入资金超2亿元",
-        "url": "http://finance.eastmoney.com/a/202612183959124755.html",
-        "publishedAt": "2026-12-18 17:36:00",
-        "source": "证券时报网"
+        "title": "算力需求激增，智算中心成储能企业新战场，多家上市公司布局",
+        "url": "http://finance.eastmoney.com/a/202612243963319221.html",
+        "publishedAt": "2026-12-24 15:08:14",
+        "source": "21世纪经济报道"
       },
       {
         "type": "news",
-        "title": "电力设备行业今日净流出资金11.55亿元，宁德时代等11股净流出资金超5000万元",
-        "url": "http://finance.eastmoney.com/a/202612173957998475.html",
-        "publishedAt": "2026-12-17 17:40:00",
+        "title": "16股特大单净流入资金超2亿元",
+        "url": "http://finance.eastmoney.com/a/202612183959124755.html",
+        "publishedAt": "2026-12-18 17:36:00",
         "source": "证券时报网"
       }
     ]
@@ -5648,7 +5508,36 @@
   },
   "002957": {
     "name": "科瑞技术",
-    "announcements": [],
+    "announcements": [
+      {
+        "type": "announcement",
+        "title": "关于2025年股票期权与限制性股票激励计划之限制性股票回购注销完成的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002957&announcementId=1225743380&orgId=9900036562&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "关于2027年度公司申请授信总额度及为子公司提供担保的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002957&announcementId=1225743339&orgId=9900036562&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "关于召开公司2027年第一次临时股东会的通知",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002957&announcementId=1225743338&orgId=9900036562&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "第五届董事会第十次会议决议公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002957&announcementId=1225743337&orgId=9900036562&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      }
+    ],
     "news": [
       {
         "type": "news",
@@ -5666,6 +5555,13 @@
       },
       {
         "type": "news",
+        "title": "35.22亿主力资金净流入，新型工业化概念涨2.50%",
+        "url": "http://finance.eastmoney.com/a/202612243963399869.html",
+        "publishedAt": "2026-12-24 16:38:00",
+        "source": "证券时报网"
+      },
+      {
+        "type": "news",
         "title": "共封装光学(CPO)概念下跌4.49%，主力资金净流出184股",
         "url": "http://finance.eastmoney.com/a/202612223961308294.html",
         "publishedAt": "2026-12-22 16:32:00",
@@ -5677,19 +5573,26 @@
         "url": "http://finance.eastmoney.com/a/202612163956941732.html",
         "publishedAt": "2026-12-16 17:32:00",
         "source": "证券时报网"
-      },
-      {
-        "type": "news",
-        "title": "共封装光学(CPO)概念涨1.31%，主力资金净流入这些股",
-        "url": "http://finance.eastmoney.com/a/202612163956945676.html",
-        "publishedAt": "2026-12-16 17:33:00",
-        "source": "证券时报网"
       }
     ]
   },
   "002169": {
     "name": "智光电气",
     "announcements": [
+      {
+        "type": "announcement",
+        "title": "关于聘任副总裁的公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002169&announcementId=1225742717&orgId=9900003602&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
+      {
+        "type": "announcement",
+        "title": "第七届董事会第十六次会议决议公告",
+        "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002169&announcementId=1225742716&orgId=9900003602&announcementTime=2026-12-25",
+        "publishedAt": "2026-12-25",
+        "source": "巨潮资讯"
+      },
       {
         "type": "announcement",
         "title": "关于公司高级管理人员辞职的公告",
@@ -5806,10 +5709,10 @@
       },
       {
         "type": "news",
-        "title": "2家公司披露定增预案",
-        "url": "http://finance.eastmoney.com/a/202612233962116374.html",
-        "publishedAt": "2026-12-23 09:34:00",
-        "source": "证券时报网"
+        "title": "云南锗业：拟3亿元收购子公司云南鑫耀8.3333%股权",
+        "url": "http://finance.eastmoney.com/a/202612233962680733.html",
+        "publishedAt": "2026-12-23 08:46:49",
+        "source": "中国证券报·中证网"
       }
     ]
   }
