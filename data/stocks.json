@@ -70,12 +70,12 @@
     "conclusion": "国产GPU旗手但毛利拐点未现、估值偏高，黄灯限仓观望右侧确认",
     "price": 837.7,
     "marketCap": 5267.91,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥749.22–868.0",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥913.68）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 913.68,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 839.73,
@@ -90,8 +90,8 @@
       "pe": 126.36,
       "pb": 34.83,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:56+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:56+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -104,7 +104,7 @@
       "floatMarketCapLocalYi": 5267.91,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -112,7 +112,7 @@
       "dailyChangePct": -0.24,
       "valuationGapPct": 9.07,
       "summary": "位于计划区间；当日涨跌 -0.24%；合理中枢位于现价上方 9.07%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -187,12 +187,12 @@
     "conclusion": "双生态位稳健但毛利拐点缺失，黄灯持有待毛利修复确认",
     "price": 192.2,
     "marketCap": 4466.38,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥124.08–143.75",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥151.32）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 151.32,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 190.55,
@@ -207,8 +207,8 @@
       "pe": 130.22,
       "pb": 16.92,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:58+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:58+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -221,7 +221,7 @@
       "floatMarketCapLocalYi": 4466.38,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -229,7 +229,7 @@
       "dailyChangePct": 0.87,
       "valuationGapPct": -21.27,
       "summary": "高于计划区间；当日涨跌 +0.87%；合理中枢位于现价下方 21.27%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -304,12 +304,12 @@
     "conclusion": "新上市GPU高成长标的，3命中绿灯但盈利未兑现、客户集中，限仓持有",
     "price": 378.77,
     "marketCap": 1515.46,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥262.47–291.63",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥291.63）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 291.63,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 370.13,
@@ -324,8 +324,8 @@
       "pe": 777.03,
       "pb": 10.88,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:59+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:59+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -338,7 +338,7 @@
       "floatMarketCapLocalYi": 164.44,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -346,7 +346,7 @@
       "dailyChangePct": 2.33,
       "valuationGapPct": -23.01,
       "summary": "高于计划区间；当日涨跌 +2.33%；合理中枢位于现价下方 23.01%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -421,12 +421,12 @@
     "conclusion": "全自主CPU信创标的但拐点未确认、持续亏损，红灯低配观望",
     "price": 86.19,
     "marketCap": 345.62,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "不狙击",
     "sniperNote": "0维命中，不符合建仓标准，暂不入池",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 82.35,
@@ -441,8 +441,8 @@
       "pe": -72.94,
       "pb": 16.35,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -455,7 +455,7 @@
       "floatMarketCapLocalYi": 345.62,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -463,7 +463,7 @@
       "dailyChangePct": 4.66,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 +4.66%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -538,12 +538,12 @@
     "conclusion": "设备平台型龙头国产化主线清晰，绿灯核心仓持有",
     "price": 518.6,
     "marketCap": 3775.68,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥404.31–449.23",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥449.23）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 449.23,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 507.68,
@@ -558,8 +558,8 @@
       "pe": 65.28,
       "pb": 8.82,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:30+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:30+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -572,7 +572,7 @@
       "floatMarketCapLocalYi": 3772.55,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -580,7 +580,7 @@
       "dailyChangePct": 2.15,
       "valuationGapPct": -13.38,
       "summary": "高于计划区间；当日涨跌 +2.15%；合理中枢位于现价下方 13.38%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -655,12 +655,12 @@
     "conclusion": "高端刻蚀龙头4命中绿灯，订单饱满但盯现金流质量",
     "price": 244.96,
     "marketCap": 2346.33,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥178.4–198.22",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥198.22）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 198.22,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 244.94,
@@ -675,8 +675,8 @@
       "pe": 46.61,
       "pb": 7.47,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -689,7 +689,7 @@
       "floatMarketCapLocalYi": 2309.27,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -697,7 +697,7 @@
       "dailyChangePct": 0.01,
       "valuationGapPct": -19.08,
       "summary": "高于计划区间；当日涨跌 +0.01%；合理中枢位于现价下方 19.08%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -771,13 +771,13 @@
     },
     "conclusion": "薄膜沉积龙头4命中绿灯，110亿订单支撑主升",
     "price": 499.18,
-    "marketCap": 1458.47,
-    "asOf": "2026-12-31 15:46",
+    "marketCap": 1482.28,
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥248.63–276.26",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥276.26）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 276.26,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 502.96,
@@ -789,11 +789,11 @@
       "volume": 4517043.0,
       "turnoverAmount": 225774.0,
       "turnoverRate": 1.59,
-      "pe": 52.07,
-      "pb": 10.55,
+      "pe": 52.92,
+      "pb": 10.73,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:54+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:54+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -802,11 +802,11 @@
         "腾讯行情": 499.18
       },
       "sourceDifferencePct": null,
-      "marketCapLocalYi": 1458.47,
+      "marketCapLocalYi": 1482.28,
       "floatMarketCapLocalYi": 1418.61,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -814,7 +814,7 @@
       "dailyChangePct": -0.75,
       "valuationGapPct": -44.66,
       "summary": "高于计划区间；当日涨跌 -0.75%；合理中枢位于现价下方 44.66%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -889,12 +889,12 @@
     "conclusion": "涂胶显影唯一量产4命中绿灯，但扣非亏损限底仓",
     "price": 275.01,
     "marketCap": 555.8,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥111.91–124.35",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥124.35）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 124.35,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 273.08,
@@ -909,8 +909,8 @@
       "pe": 2077.13,
       "pb": 20.14,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:49+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:49+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -923,7 +923,7 @@
       "floatMarketCapLocalYi": 555.8,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -931,7 +931,7 @@
       "dailyChangePct": 0.71,
       "valuationGapPct": -54.78,
       "summary": "高于计划区间；当日涨跌 +0.71%；合理中枢位于现价下方 54.78%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1006,12 +1006,12 @@
     "conclusion": "设备零部件国产化3命中绿灯，产能爬坡兑现中",
     "price": 101.82,
     "marketCap": 311.78,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥70.38–78.2",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥78.2）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 78.2,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 101.0,
@@ -1026,8 +1026,8 @@
       "pe": 166.64,
       "pb": 6.68,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:44+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:44+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1040,7 +1040,7 @@
       "floatMarketCapLocalYi": 311.78,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -1048,7 +1048,7 @@
       "dailyChangePct": 0.81,
       "valuationGapPct": -23.2,
       "summary": "高于计划区间；当日涨跌 +0.81%；合理中枢位于现价下方 23.20%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1123,12 +1123,12 @@
     "conclusion": "光芯片稀缺龙头5命中满绿，基本面极优但绝对涨幅过大需移动止盈",
     "price": 700.06,
     "marketCap": 872.69,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥487.98–542.2",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥542.2）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 542.2,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 691.7,
@@ -1143,8 +1143,8 @@
       "pe": 78.7,
       "pb": 24.8,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:59+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:59+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1157,7 +1157,7 @@
       "floatMarketCapLocalYi": 861.44,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -1165,7 +1165,7 @@
       "dailyChangePct": 1.21,
       "valuationGapPct": -22.55,
       "summary": "高于计划区间；当日涨跌 +1.21%；合理中枢位于现价下方 22.55%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1240,12 +1240,12 @@
     "conclusion": "光纤一体化龙头4命中绿灯，涨价弹性强但绝对市值已透支需防回撤",
     "price": 220.68,
     "marketCap": 1827.02,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥328.53–365.51",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥365.51）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 365.51,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 220.98,
@@ -1260,8 +1260,8 @@
       "pe": 28.23,
       "pb": 10.27,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:44+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:44+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1274,7 +1274,7 @@
       "floatMarketCapLocalYi": 896.71,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -1282,7 +1282,7 @@
       "dailyChangePct": -0.14,
       "valuationGapPct": 65.63,
       "summary": "低于计划区间；当日涨跌 -0.14%；合理中枢位于现价上方 65.63%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1357,12 +1357,12 @@
     "conclusion": "绿灯龙头戴维斯双击，持有但防PEG透支",
     "price": 364.79,
     "marketCap": 4276.27,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥892.27–1195.83",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥1379.81）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 1379.81,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 368.25,
@@ -1377,8 +1377,8 @@
       "pe": 16.51,
       "pb": 4.79,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:33+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:33+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1391,7 +1391,7 @@
       "floatMarketCapLocalYi": 4028.32,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -1399,7 +1399,7 @@
       "dailyChangePct": -0.94,
       "valuationGapPct": 278.25,
       "summary": "低于计划区间；当日涨跌 -0.94%；合理中枢位于现价上方 278.25%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1474,12 +1474,12 @@
     "conclusion": "黄灯，环比承压待1.6T接力",
     "price": 153.7,
     "marketCap": 2143.71,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥408.32–547.24",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥631.42）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 631.42,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 155.41,
@@ -1494,8 +1494,8 @@
       "pe": 14.71,
       "pb": 7.67,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1508,7 +1508,7 @@
       "floatMarketCapLocalYi": 1928.51,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -1516,7 +1516,7 @@
       "dailyChangePct": -1.1,
       "valuationGapPct": 310.81,
       "summary": "低于计划区间；当日涨跌 -1.10%；合理中枢位于现价上方 310.81%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1591,12 +1591,12 @@
     "conclusion": "绿灯，稳健光器件平台",
     "price": 126.57,
     "marketCap": 1379.14,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥202.44–224.93",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥224.93）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 224.93,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 128.2,
@@ -1611,8 +1611,8 @@
       "pe": 52.33,
       "pb": 21.45,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:15+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:15+08:00",
+      "quoteAgeHours": 23.73,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1625,7 +1625,7 @@
       "floatMarketCapLocalYi": 1376.06,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -1633,7 +1633,7 @@
       "dailyChangePct": -1.27,
       "valuationGapPct": 77.71,
       "summary": "低于计划区间；当日涨跌 -1.27%；合理中枢位于现价上方 77.71%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1708,12 +1708,12 @@
     "conclusion": "红灯，业绩下滑等MPO兑现",
     "price": 100.55,
     "marketCap": 228.38,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "不狙击",
     "sniperNote": "0维命中，不符合建仓标准，暂不入池",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 102.25,
@@ -1728,8 +1728,8 @@
       "pe": 68.44,
       "pb": 12.75,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:33+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:33+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1742,7 +1742,7 @@
       "floatMarketCapLocalYi": 191.8,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -1750,7 +1750,7 @@
       "dailyChangePct": -1.66,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 -1.66%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1825,12 +1825,12 @@
     "conclusion": "黄灯，先进封装稀缺标的但毛利承压",
     "price": 120.61,
     "marketCap": 2254.28,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥46.2–53.52",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥56.34）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 56.34,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 118.05,
@@ -1845,8 +1845,8 @@
       "pe": 290.35,
       "pb": 11.66,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:44+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:44+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1859,7 +1859,7 @@
       "floatMarketCapLocalYi": 224.43,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -1867,7 +1867,7 @@
       "dailyChangePct": 2.17,
       "valuationGapPct": -53.29,
       "summary": "高于计划区间；当日涨跌 +2.17%；合理中枢位于现价下方 53.29%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -1942,12 +1942,12 @@
     "conclusion": "黄灯，盈利修复中",
     "price": 50.34,
     "marketCap": 900.79,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥32.59–37.75",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥39.74）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 39.74,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 49.5,
@@ -1962,8 +1962,8 @@
       "pe": 40.42,
       "pb": 3.05,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:38+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:38+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -1976,7 +1976,7 @@
       "floatMarketCapLocalYi": 900.79,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -1984,7 +1984,7 @@
       "dailyChangePct": 1.7,
       "valuationGapPct": -21.06,
       "summary": "高于计划区间；当日涨跌 +1.70%；合理中枢位于现价下方 21.06%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2059,12 +2059,12 @@
     "conclusion": "绿灯，AMD链高弹性但含投资收益",
     "price": 37.96,
     "marketCap": 605.01,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥30.19–33.54",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥33.54）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 33.54,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 37.79,
@@ -2079,8 +2079,8 @@
       "pe": 17.7,
       "pb": 2.71,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:51+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:51+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2093,7 +2093,7 @@
       "floatMarketCapLocalYi": 576.02,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -2101,7 +2101,7 @@
       "dailyChangePct": 0.45,
       "valuationGapPct": -11.64,
       "summary": "高于计划区间；当日涨跌 +0.45%；合理中枢位于现价下方 11.64%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2176,12 +2176,12 @@
     "conclusion": "黄灯，景气修复温和",
     "price": 23.19,
     "marketCap": 367.54,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥33.82–39.18",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥41.24）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 41.24,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 22.65,
@@ -2196,8 +2196,8 @@
       "pe": 29.94,
       "pb": 2.68,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:57+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:57+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2210,7 +2210,7 @@
       "floatMarketCapLocalYi": 367.48,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -2218,7 +2218,7 @@
       "dailyChangePct": 2.38,
       "valuationGapPct": 77.84,
       "summary": "低于计划区间；当日涨跌 +2.38%；合理中枢位于现价上方 77.84%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2295,12 +2295,12 @@
     "conclusion": "绿灯五维但触发虚假繁荣红线，控仓",
     "price": 168.02,
     "marketCap": 772.32,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（虚假繁荣），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 166.0,
@@ -2315,8 +2315,8 @@
       "pe": 5.14,
       "pb": 2.55,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:54+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:54+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2329,7 +2329,7 @@
       "floatMarketCapLocalYi": 473.57,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -2337,7 +2337,7 @@
       "dailyChangePct": 1.22,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +1.22%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2414,12 +2414,12 @@
     "conclusion": "绿灯五维但触发虚假繁荣红线，控仓",
     "price": 122.41,
     "marketCap": 582.2,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（虚假繁荣），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 120.3,
@@ -2434,8 +2434,8 @@
       "pe": 6.07,
       "pb": 4.23,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:38+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:38+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2448,7 +2448,7 @@
       "floatMarketCapLocalYi": 582.2,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -2456,7 +2456,7 @@
       "dailyChangePct": 1.75,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +1.75%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2533,12 +2533,12 @@
     "conclusion": "绿灯五维但触发虚假繁荣红线，控仓",
     "price": 141.85,
     "marketCap": 453.52,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（虚假繁荣），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 141.55,
@@ -2553,8 +2553,8 @@
       "pe": 4.79,
       "pb": 3.79,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:54+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:54+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2567,7 +2567,7 @@
       "floatMarketCapLocalYi": 332.38,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -2575,7 +2575,7 @@
       "dailyChangePct": 0.21,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +0.21%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2650,12 +2650,12 @@
     "conclusion": "黄灯，分销低毛利但回款强",
     "price": 76.88,
     "marketCap": 361.62,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥153.93–184.72",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥194.44）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 194.44,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 77.36,
@@ -2670,8 +2670,8 @@
       "pe": 6.54,
       "pb": 4.27,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:27+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:27+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2684,7 +2684,7 @@
       "floatMarketCapLocalYi": 345.45,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -2692,7 +2692,7 @@
       "dailyChangePct": -0.62,
       "valuationGapPct": 152.91,
       "summary": "低于计划区间；当日涨跌 -0.62%；合理中枢位于现价上方 152.91%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2767,12 +2767,12 @@
     "conclusion": "绿灯，国产DRAM IDM龙头，AI+国产替代双轮，但mega-cap周期股，仓位从严",
     "price": 36.4,
     "marketCap": 24709.81,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥50.91–68.22",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥78.72）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 78.72,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 35.95,
@@ -2787,8 +2787,8 @@
       "pe": 17.75,
       "pb": 9.62,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:50+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:50+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2801,7 +2801,7 @@
       "floatMarketCapLocalYi": 1639.11,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -2809,7 +2809,7 @@
       "dailyChangePct": 1.25,
       "valuationGapPct": 116.26,
       "summary": "低于计划区间；当日涨跌 +1.25%；合理中枢位于现价上方 116.26%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2818,7 +2818,7 @@
     "code": "600487",
     "price": 35.1,
     "marketCap": 865.68,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "沪市主板",
     "sector": "光纤光缆+海洋通信",
     "layer": "L1",
@@ -2891,7 +2891,7 @@
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥88.83）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 88.83,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 34.69,
@@ -2906,8 +2906,8 @@
       "pe": 13.38,
       "pb": 2.34,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:34+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:34+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -2920,7 +2920,7 @@
       "floatMarketCapLocalYi": 861.23,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -2928,7 +2928,7 @@
       "dailyChangePct": 1.18,
       "valuationGapPct": 153.08,
       "summary": "低于计划区间；当日涨跌 +1.18%；合理中枢位于现价上方 153.08%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -2937,7 +2937,7 @@
     "code": "600522",
     "price": 20.91,
     "marketCap": 713.65,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "沪市主板",
     "sector": "通信光缆+海洋系统",
     "layer": "L1",
@@ -3010,7 +3010,7 @@
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥50.51）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 50.51,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 20.58,
@@ -3025,8 +3025,8 @@
       "pe": 15.63,
       "pb": 1.78,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:50+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:50+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3039,7 +3039,7 @@
       "floatMarketCapLocalYi": 713.65,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -3047,7 +3047,7 @@
       "dailyChangePct": 1.6,
       "valuationGapPct": 141.56,
       "summary": "低于计划区间；当日涨跌 +1.60%；合理中枢位于现价上方 141.56%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3122,12 +3122,12 @@
     "conclusion": "黄灯。12英寸硅片放量带来拐点，但毛利率绝对值低、现金流弱，属高赔率左侧标的，需验证良率与盈利持续性。",
     "price": 26.4,
     "marketCap": 203.86,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥27.63–32.02",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥33.7）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 33.7,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 26.03,
@@ -3142,8 +3142,8 @@
       "pe": 145.96,
       "pb": 1.89,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:55+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:55+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3156,7 +3156,7 @@
       "floatMarketCapLocalYi": 203.86,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -3164,7 +3164,7 @@
       "dailyChangePct": 1.42,
       "valuationGapPct": 27.65,
       "summary": "低于计划区间；当日涨跌 +1.42%；合理中枢位于现价上方 27.65%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3239,12 +3239,12 @@
     "conclusion": "黄灯。平台化与HBM前驱体逻辑扎实，但整体营收承压、现金流转负，需等前驱体稼动率与光刻胶放量兑现。",
     "price": 74.23,
     "marketCap": 353.28,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥98.26–113.84",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥119.83）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 119.83,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 72.89,
@@ -3259,8 +3259,8 @@
       "pe": 34.03,
       "pb": 4.15,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:15:00+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3273,7 +3273,7 @@
       "floatMarketCapLocalYi": 236.44,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -3281,7 +3281,7 @@
       "dailyChangePct": 1.84,
       "valuationGapPct": 61.43,
       "summary": "低于计划区间；当日涨跌 +1.84%；合理中枢位于现价上方 61.43%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3356,12 +3356,12 @@
     "conclusion": "绿灯。五维命中4项，CMP抛光垫龙头加速兑现，经营杠杆与现金流健康，属半导体材料核心持仓。",
     "price": 58.58,
     "marketCap": 559.37,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥57.66–64.07",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥64.07）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 64.07,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 57.08,
@@ -3376,8 +3376,8 @@
       "pe": 53.14,
       "pb": 9.53,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:51+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:51+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3390,7 +3390,7 @@
       "floatMarketCapLocalYi": 436.24,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -3398,7 +3398,7 @@
       "dailyChangePct": 2.63,
       "valuationGapPct": 9.37,
       "summary": "位于计划区间；当日涨跌 +2.63%；合理中枢位于现价上方 9.37%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3473,12 +3473,12 @@
     "conclusion": "黄灯。质地优异、现金流好，但毛利率微降、PEG偏高，属需要等估值消化的高质量标的。",
     "price": 220.0,
     "marketCap": 502.38,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥151.99–176.08",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥185.35）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 185.35,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 218.5,
@@ -3493,8 +3493,8 @@
       "pe": 32.43,
       "pb": 8.71,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:01+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:14:34+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3507,7 +3507,7 @@
       "floatMarketCapLocalYi": 502.38,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -3515,7 +3515,7 @@
       "dailyChangePct": 0.69,
       "valuationGapPct": -15.75,
       "summary": "高于计划区间；当日涨跌 +0.69%；合理中枢位于现价下方 15.75%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3590,12 +3590,12 @@
     "conclusion": "绿灯。五维命中4项，平台型材料加速兑现、盈利质量改善，属高确定性成长标的。",
     "price": 76.0,
     "marketCap": 238.17,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥61.22–68.02",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥68.02）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 68.02,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 73.6,
@@ -3610,8 +3610,8 @@
       "pe": 56.45,
       "pb": 4.32,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:57+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:57+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3624,7 +3624,7 @@
       "floatMarketCapLocalYi": 211.81,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -3632,7 +3632,7 @@
       "dailyChangePct": 3.26,
       "valuationGapPct": -10.5,
       "summary": "高于计划区间；当日涨跌 +3.26%；合理中枢位于现价下方 10.50%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3707,12 +3707,12 @@
     "conclusion": "绿灯。五维命中4项，低PEG+半导体耗材稀缺性，安全边际高；唯一隐患是经营现金流为负需跟踪。",
     "price": 30.06,
     "marketCap": 387.77,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥47.62–63.82",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥73.64）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 73.64,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 29.06,
@@ -3727,8 +3727,8 @@
       "pe": 24.56,
       "pb": 2.03,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:46+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:46+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3741,7 +3741,7 @@
       "floatMarketCapLocalYi": 322.41,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -3749,7 +3749,7 @@
       "dailyChangePct": 3.44,
       "valuationGapPct": 144.98,
       "summary": "低于计划区间；当日涨跌 +3.44%；合理中枢位于现价上方 144.98%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3824,12 +3824,12 @@
     "conclusion": "绿灯。五维命中4项，AI+涨价双逻辑最强，现金流健康，属PCB/CCL主线核心持仓。",
     "price": 56.31,
     "marketCap": 1367.77,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥125.8–139.78",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥139.78）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 139.78,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 55.63,
@@ -3844,8 +3844,8 @@
       "pe": 17.95,
       "pb": 5.69,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:59+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:59+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3858,7 +3858,7 @@
       "floatMarketCapLocalYi": 1358.06,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -3866,7 +3866,7 @@
       "dailyChangePct": 1.22,
       "valuationGapPct": 148.23,
       "summary": "低于计划区间；当日涨跌 +1.22%；合理中枢位于现价上方 148.23%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -3941,12 +3941,12 @@
     "conclusion": "绿灯。五维全中，AI算力CCL弹性最大；唯一隐患是现金流仍为负、估值预期高，宜分批建仓。",
     "price": 148.78,
     "marketCap": 354.85,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥177.39–197.1",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥197.1）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 197.1,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 147.46,
@@ -3961,8 +3961,8 @@
       "pe": 23.15,
       "pb": 6.25,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:53+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:53+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -3975,7 +3975,7 @@
       "floatMarketCapLocalYi": 350.05,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -3983,7 +3983,7 @@
       "dailyChangePct": 0.9,
       "valuationGapPct": 32.48,
       "summary": "低于计划区间；当日涨跌 +0.90%；合理中枢位于现价上方 32.48%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4058,12 +4058,12 @@
     "conclusion": "绿灯。五维命中4项，AI PCB龙头订单可见度最高、定价权最强，属主线核心持仓。",
     "price": 67.68,
     "marketCap": 1309.23,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥122.09–163.63",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥176.18）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 176.18,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 67.67,
@@ -4078,8 +4078,8 @@
       "pe": 19.46,
       "pb": 6.38,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:14:39+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4092,7 +4092,7 @@
       "floatMarketCapLocalYi": 1307.98,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -4100,7 +4100,7 @@
       "dailyChangePct": 0.01,
       "valuationGapPct": 160.31,
       "summary": "低于计划区间；当日涨跌 +0.01%；合理中枢位于现价上方 160.31%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4175,12 +4175,12 @@
     "conclusion": "绿灯。五维命中4项，AI PCB+IC载板双主线，盈利结构优化，属稳健成长核心持仓。",
     "price": 181.13,
     "marketCap": 1233.74,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥271.3–301.44",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥301.44）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 301.44,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 175.65,
@@ -4195,8 +4195,8 @@
       "pe": 24.29,
       "pb": 6.16,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:30+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:30+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4209,7 +4209,7 @@
       "floatMarketCapLocalYi": 1204.22,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -4217,7 +4217,7 @@
       "dailyChangePct": 3.12,
       "valuationGapPct": 66.42,
       "summary": "低于计划区间；当日涨跌 +3.12%；合理中枢位于现价上方 66.42%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4292,12 +4292,12 @@
     "conclusion": "绿灯。五维命中4项，全球AI PCB龙头、现金流最强，属主线核心持仓（S2未达仅因增速略低于30%）。",
     "price": 105.5,
     "marketCap": 1036.84,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥271.79–364.26",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥420.3）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 420.3,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 105.77,
@@ -4312,8 +4312,8 @@
       "pe": 23.29,
       "pb": 2.71,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:30+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:30+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4326,7 +4326,7 @@
       "floatMarketCapLocalYi": 912.78,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -4334,7 +4334,7 @@
       "dailyChangePct": -0.26,
       "valuationGapPct": 298.39,
       "summary": "低于计划区间；当日涨跌 -0.26%；合理中枢位于现价上方 298.39%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4409,12 +4409,12 @@
     "conclusion": "黄灯。13只中基本面最弱，毛利下滑、净利负增；仅有高端AI/光模块前瞻逻辑，宜小仓观察等待反转确认。",
     "price": 48.4,
     "marketCap": 520.41,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥90.77–105.16",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥110.7）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 110.7,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 48.4,
@@ -4429,8 +4429,8 @@
       "pe": 27.41,
       "pb": 2.79,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:15:00+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4443,7 +4443,7 @@
       "floatMarketCapLocalYi": 475.34,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -4451,7 +4451,7 @@
       "dailyChangePct": 0.0,
       "valuationGapPct": 128.72,
       "summary": "低于计划区间；当日涨跌 +0.00%；合理中枢位于现价上方 128.72%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4526,12 +4526,12 @@
     "conclusion": "绿灯。五维命中4项，光模块并表带来高弹性；但PCB基本盘盈利走弱、估值偏高，需区分光模块与PCB两块质量。",
     "price": 64.88,
     "marketCap": 1263.22,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥189.41–253.85",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥292.91）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 292.91,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 64.77,
@@ -4546,8 +4546,8 @@
       "pe": 23.17,
       "pb": 4.8,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4560,7 +4560,7 @@
       "floatMarketCapLocalYi": 899.45,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -4568,7 +4568,7 @@
       "dailyChangePct": 0.17,
       "valuationGapPct": 351.46,
       "summary": "低于计划区间；当日涨跌 +0.17%；合理中枢位于现价上方 351.46%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4577,7 +4577,7 @@
     "code": "601231",
     "price": 16.0,
     "marketCap": 382.23,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "沪市主板",
     "sector": "SiP系统级封装",
     "layer": "L1",
@@ -4650,7 +4650,7 @@
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥41.41）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 41.41,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 15.63,
@@ -4665,8 +4665,8 @@
       "pe": 17.97,
       "pb": 1.66,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:40+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:40+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4679,7 +4679,7 @@
       "floatMarketCapLocalYi": 382.23,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -4687,7 +4687,7 @@
       "dailyChangePct": 2.37,
       "valuationGapPct": 158.81,
       "summary": "低于计划区间；当日涨跌 +2.37%；合理中枢位于现价上方 158.81%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4696,7 +4696,7 @@
     "code": "002436",
     "price": 26.16,
     "marketCap": 444.63,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "深市主板",
     "sector": "PCB/IC载板",
     "layer": "L1",
@@ -4769,7 +4769,7 @@
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥19.8）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 19.8,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 26.31,
@@ -4784,8 +4784,8 @@
       "pe": 100.54,
       "pb": 7.97,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4798,7 +4798,7 @@
       "floatMarketCapLocalYi": 397.09,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -4806,7 +4806,7 @@
       "dailyChangePct": -0.57,
       "valuationGapPct": -24.31,
       "summary": "高于计划区间；当日涨跌 -0.57%；合理中枢位于现价下方 24.31%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -4815,7 +4815,7 @@
     "code": "601208",
     "price": 24.62,
     "marketCap": 248.71,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "沪市主板",
     "sector": "电子材料/光学膜",
     "layer": "L1",
@@ -4888,7 +4888,7 @@
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥36.29）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 36.29,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 24.42,
@@ -4903,8 +4903,8 @@
       "pe": 55.78,
       "pb": 4.01,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:43+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:43+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -4917,7 +4917,7 @@
       "floatMarketCapLocalYi": 248.71,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -4925,7 +4925,7 @@
       "dailyChangePct": 0.82,
       "valuationGapPct": 47.4,
       "summary": "低于计划区间；当日涨跌 +0.82%；合理中枢位于现价上方 47.40%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5000,12 +5000,12 @@
     "conclusion": "黄灯。三维命中，国产导热界面材料弹性大，但 SiP 突破尚未量产验证；修正后 g=78% 远低于市场乐观口径，需警惕 g 失真。",
     "price": 54.84,
     "marketCap": 63.78,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥99.42–130.71",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥137.59）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 137.59,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 53.76,
@@ -5020,8 +5020,8 @@
       "pe": 87.31,
       "pb": 4.03,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:51+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:51+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5034,7 +5034,7 @@
       "floatMarketCapLocalYi": 45.99,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -5042,7 +5042,7 @@
       "dailyChangePct": 2.01,
       "valuationGapPct": 150.89,
       "summary": "低于计划区间；当日涨跌 +2.01%；合理中枢位于现价上方 150.89%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5117,12 +5117,12 @@
     "conclusion": "黄灯。三维命中，TGV 是好赛道但量产时间窗不明确；当前 PE 极高（400+），PEG 失效，建议以 '量产事件驱动' 替代纯 PEG 框架。",
     "price": 40.94,
     "marketCap": 91.98,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥31.18–36.13",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥38.03）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 38.03,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 40.09,
@@ -5137,8 +5137,8 @@
       "pe": -33.01,
       "pb": 9.55,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:42+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:42+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5151,7 +5151,7 @@
       "floatMarketCapLocalYi": 91.98,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -5159,7 +5159,7 @@
       "dailyChangePct": 2.12,
       "valuationGapPct": -7.11,
       "summary": "高于计划区间；当日涨跌 +2.12%；合理中枢位于现价下方 7.11%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5234,12 +5234,12 @@
     "conclusion": "黄灯。两维命中，电子特气国产替代是好赛道，但亏损+小盘+PEG 失效，需 PS 锚定；建议 5% 仓位上限。",
     "price": 15.04,
     "marketCap": 222.18,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥9.44–10.93",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥11.51）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 11.51,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 14.73,
@@ -5254,8 +5254,8 @@
       "pe": -1247.82,
       "pb": 7.34,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:51+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:51+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5268,7 +5268,7 @@
       "floatMarketCapLocalYi": 222.18,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -5276,7 +5276,7 @@
       "dailyChangePct": 2.1,
       "valuationGapPct": -23.47,
       "summary": "高于计划区间；当日涨跌 +2.10%；合理中枢位于现价下方 23.47%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5351,12 +5351,12 @@
     "conclusion": "黄灯。三维命中，国产微电子焊接材料替代是好赛道；PEG 失真需配合 PE 锚定。",
     "price": 40.9,
     "marketCap": 74.63,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥39.24–45.46",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥47.85）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 47.85,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 40.76,
@@ -5371,8 +5371,8 @@
       "pe": 78.39,
       "pb": 6.02,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:12+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:12+08:00",
+      "quoteAgeHours": 23.73,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5385,7 +5385,7 @@
       "floatMarketCapLocalYi": 56.25,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -5393,7 +5393,7 @@
       "dailyChangePct": 0.34,
       "valuationGapPct": 16.99,
       "summary": "位于计划区间；当日涨跌 +0.34%；合理中枢位于现价上方 16.99%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5468,12 +5468,12 @@
     "conclusion": "黄灯。三维命中，国产溅射靶材是好赛道；PEG 失真需 PS 锚定。",
     "price": 38.0,
     "marketCap": 321.69,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥15.8–18.31",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥19.27）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 19.27,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 38.0,
@@ -5488,8 +5488,8 @@
       "pe": 113.78,
       "pb": 7.19,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:56+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:56+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5502,7 +5502,7 @@
       "floatMarketCapLocalYi": 321.69,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -5510,7 +5510,7 @@
       "dailyChangePct": 0.0,
       "valuationGapPct": -49.29,
       "summary": "高于计划区间；当日涨跌 +0.00%；合理中枢位于现价下方 49.29%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5584,13 +5584,13 @@
     },
     "conclusion": "黄灯。三维命中，港股 CCL 龙头稳健增长；PEG 中性，估值合理。港币汇率波动需关注。",
     "price": 21.5,
-    "marketCap": 575.65,
-    "asOf": "2026-12-31 15:46",
+    "marketCap": 575.91,
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "HK$37.21–49.87",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 HK$53.3）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪（港股，单位为港元）",
     "fairValue": 53.3,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 20.72,
@@ -5606,7 +5606,7 @@
       "pb": 3.7,
       "currency": "HKD",
       "quoteTime": "2026-12-31T11:59:59+08:00",
-      "quoteAgeHours": 3.78,
+      "quoteAgeHours": 27.97,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5618,8 +5618,8 @@
       "marketCapLocalYi": 677.5618,
       "floatMarketCapLocalYi": 677.5618,
       "marketCapAccepted": true,
-      "fxRateApplied": 0.84959,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "fxRateApplied": 0.84998,
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -5627,7 +5627,7 @@
       "dailyChangePct": 3.76,
       "valuationGapPct": 147.91,
       "summary": "低于计划区间；当日涨跌 +3.76%；合理中枢位于现价上方 147.91%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5702,12 +5702,12 @@
     "conclusion": "黄灯。四维命中（仅指引缺失），MLCC 国产化龙头；现价 PEG 偏高但 EPS 置信度高，建议金字塔分批建仓。",
     "price": 34.51,
     "marketCap": 344.08,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥23.25–26.93",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥28.35）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 28.35,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 34.15,
@@ -5722,8 +5722,8 @@
       "pe": 51.64,
       "pb": 4.6,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5736,7 +5736,7 @@
       "floatMarketCapLocalYi": 294.6,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -5744,7 +5744,7 @@
       "dailyChangePct": 1.05,
       "valuationGapPct": -17.85,
       "summary": "高于计划区间；当日涨跌 +1.05%；合理中枢位于现价下方 17.85%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5819,12 +5819,12 @@
     "conclusion": "黄灯（1维命中），成熟期阶段，金字塔建仓：待Q1利空消化、",
     "price": 31.42,
     "marketCap": 402.05,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥53.14–61.56",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥64.8）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 64.8,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 29.89,
@@ -5839,8 +5839,8 @@
       "pe": 81.8,
       "pb": 10.57,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:30+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:30+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5853,7 +5853,7 @@
       "floatMarketCapLocalYi": 356.84,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -5861,7 +5861,7 @@
       "dailyChangePct": 5.12,
       "valuationGapPct": 106.24,
       "summary": "低于计划区间；当日涨跌 +5.12%；合理中枢位于现价上方 106.24%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -5936,12 +5936,12 @@
     "conclusion": "黄灯（1维命中），成熟期阶段，金字塔：跟踪订单交付兑现",
     "price": 54.68,
     "marketCap": 204.75,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥68.43–79.28",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥83.45）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 83.45,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 53.42,
@@ -5956,8 +5956,8 @@
       "pe": 98.1,
       "pb": 7.27,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -5970,7 +5970,7 @@
       "floatMarketCapLocalYi": 154.74,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -5978,7 +5978,7 @@
       "dailyChangePct": 2.36,
       "valuationGapPct": 52.62,
       "summary": "低于计划区间；当日涨跌 +2.36%；合理中枢位于现价上方 52.62%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6053,12 +6053,12 @@
     "conclusion": "黄灯（1维命中），成熟期阶段，小仓位观察",
     "price": 19.0,
     "marketCap": 33.68,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥37.39–50.11",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥57.82）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 57.82,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 19.0,
@@ -6073,8 +6073,8 @@
       "pe": -639.38,
       "pb": 5.65,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6087,7 +6087,7 @@
       "floatMarketCapLocalYi": 31.97,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -6095,7 +6095,7 @@
       "dailyChangePct": 0.0,
       "valuationGapPct": 204.32,
       "summary": "低于计划区间；当日涨跌 +0.00%；合理中枢位于现价上方 204.32%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6170,12 +6170,12 @@
     "conclusion": "绿灯（4维命中），拐点期阶段，金字塔建仓，回调加仓",
     "price": 138.55,
     "marketCap": 1691.06,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥137.19–152.43",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥152.43）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 152.43,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 135.36,
@@ -6190,8 +6190,8 @@
       "pe": 44.03,
       "pb": 7.63,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:33+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:33+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6204,7 +6204,7 @@
       "floatMarketCapLocalYi": 1586.07,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -6212,7 +6212,7 @@
       "dailyChangePct": 2.36,
       "valuationGapPct": 10.02,
       "summary": "位于计划区间；当日涨跌 +2.36%；合理中枢位于现价上方 10.02%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6287,12 +6287,12 @@
     "conclusion": "绿灯（5维命中），拐点期阶段，金字塔建仓",
     "price": 194.82,
     "marketCap": 1371.48,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥219.56–243.95",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥243.95）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 243.95,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 193.02,
@@ -6307,8 +6307,8 @@
       "pe": 11.79,
       "pb": 1.79,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:59+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:59+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6321,7 +6321,7 @@
       "floatMarketCapLocalYi": 1306.69,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -6329,7 +6329,7 @@
       "dailyChangePct": 0.93,
       "valuationGapPct": 25.22,
       "summary": "低于计划区间；当日涨跌 +0.93%；合理中枢位于现价上方 25.22%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6404,12 +6404,12 @@
     "conclusion": "黄灯（1维命中），成熟期阶段，金字塔，分批",
     "price": 21.48,
     "marketCap": 357.44,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥19.07–22.1",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥23.26）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 23.26,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 21.01,
@@ -6424,8 +6424,8 @@
       "pe": 61.29,
       "pb": 2.89,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6438,7 +6438,7 @@
       "floatMarketCapLocalYi": 357.44,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -6446,7 +6446,7 @@
       "dailyChangePct": 2.24,
       "valuationGapPct": 8.29,
       "summary": "位于计划区间；当日涨跌 +2.24%；合理中枢位于现价上方 8.29%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6521,12 +6521,12 @@
     "conclusion": "黄灯（2维命中），主升期阶段，金字塔，等Q2验证",
     "price": 94.68,
     "marketCap": 1054.39,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥77.43–89.71",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥94.43）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 94.43,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 82.4,
@@ -6541,8 +6541,8 @@
       "pe": 96.12,
       "pb": 18.25,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:42+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:42+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6555,7 +6555,7 @@
       "floatMarketCapLocalYi": 1054.39,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -6563,7 +6563,7 @@
       "dailyChangePct": 14.9,
       "valuationGapPct": -0.26,
       "summary": "高于计划区间；当日涨跌 +14.90%；合理中枢位于现价下方 0.26%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6638,12 +6638,12 @@
     "conclusion": "黄灯（1维命中），成熟期阶段，观察，等毛利拐点",
     "price": 28.19,
     "marketCap": 1390.18,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥33.66–44.55",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥46.89）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 46.89,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 27.0,
@@ -6658,8 +6658,8 @@
       "pe": 31.91,
       "pb": 1.82,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6672,7 +6672,7 @@
       "floatMarketCapLocalYi": 1135.39,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -6680,7 +6680,7 @@
       "dailyChangePct": 4.41,
       "valuationGapPct": 66.34,
       "summary": "低于计划区间；当日涨跌 +4.41%；合理中枢位于现价上方 66.34%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6755,12 +6755,12 @@
     "conclusion": "黄灯（2维命中），主升期阶段，金字塔，分批",
     "price": 60.35,
     "marketCap": 353.37,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥61.02–70.69",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥74.41）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 74.41,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 57.78,
@@ -6775,8 +6775,8 @@
       "pe": 89.42,
       "pb": 4.0,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6789,7 +6789,7 @@
       "floatMarketCapLocalYi": 296.6,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -6797,7 +6797,7 @@
       "dailyChangePct": 4.45,
       "valuationGapPct": 23.3,
       "summary": "低于计划区间；当日涨跌 +4.45%；合理中枢位于现价上方 23.30%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6872,12 +6872,12 @@
     "conclusion": "黄灯（1维命中），成熟期阶段，谨慎小仓",
     "price": 17.89,
     "marketCap": 83.16,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥31.98–42.86",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥49.45）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 49.45,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 16.26,
@@ -6892,8 +6892,8 @@
       "pe": 24.87,
       "pb": 1.5,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:50+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:50+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -6906,7 +6906,7 @@
       "floatMarketCapLocalYi": 82.81,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -6914,7 +6914,7 @@
       "dailyChangePct": 10.02,
       "valuationGapPct": 176.41,
       "summary": "低于计划区间；当日涨跌 +10.02%；合理中枢位于现价上方 176.41%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -6989,12 +6989,12 @@
     "conclusion": "绿灯（4维命中），拐点期阶段，金字塔建仓",
     "price": 237.87,
     "marketCap": 226.27,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥307.69–341.88",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥341.88）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 341.88,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 241.03,
@@ -7009,8 +7009,8 @@
       "pe": 44.99,
       "pb": 7.96,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:46+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:46+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7023,7 +7023,7 @@
       "floatMarketCapLocalYi": 226.27,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -7031,7 +7031,7 @@
       "dailyChangePct": -1.31,
       "valuationGapPct": 43.73,
       "summary": "低于计划区间；当日涨跌 -1.31%；合理中枢位于现价上方 43.73%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7106,12 +7106,12 @@
     "conclusion": "绿灯（5维命中），拐点期阶段，金字塔建仓",
     "price": 46.67,
     "marketCap": 480.52,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥96.76–129.68",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥149.62）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 149.62,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 46.29,
@@ -7126,8 +7126,8 @@
       "pe": 19.19,
       "pb": 2.16,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:15:00+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7140,7 +7140,7 @@
       "floatMarketCapLocalYi": 446.51,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -7148,7 +7148,7 @@
       "dailyChangePct": 0.82,
       "valuationGapPct": 220.59,
       "summary": "低于计划区间；当日涨跌 +0.82%；合理中枢位于现价上方 220.59%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7223,12 +7223,12 @@
     "conclusion": "黄灯（2维命中），主升期阶段，金字塔，关注毛利",
     "price": 59.58,
     "marketCap": 599.08,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥64.75–75.01",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥78.96）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 78.96,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 58.49,
@@ -7243,8 +7243,8 @@
       "pe": 33.0,
       "pb": 4.82,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:54+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:54+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7257,7 +7257,7 @@
       "floatMarketCapLocalYi": 595.91,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -7265,7 +7265,7 @@
       "dailyChangePct": 1.86,
       "valuationGapPct": 32.53,
       "summary": "低于计划区间；当日涨跌 +1.86%；合理中枢位于现价上方 32.53%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7340,12 +7340,12 @@
     "conclusion": "绿灯（4维命中），主升期阶段，金字塔建仓",
     "price": 32.01,
     "marketCap": 264.02,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥37.54–50.31",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥58.05）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 58.05,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 31.87,
@@ -7360,8 +7360,8 @@
       "pe": 18.85,
       "pb": 2.91,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:58+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:58+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7374,7 +7374,7 @@
       "floatMarketCapLocalYi": 264.02,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -7382,7 +7382,7 @@
       "dailyChangePct": 0.44,
       "valuationGapPct": 81.35,
       "summary": "低于计划区间；当日涨跌 +0.44%；合理中枢位于现价上方 81.35%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7457,12 +7457,12 @@
     "conclusion": "黄灯（1维命中），成熟期阶段，价值底仓",
     "price": 18.07,
     "marketCap": 907.16,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥20.69–27.73",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥31.99）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 31.99,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 17.6,
@@ -7477,8 +7477,8 @@
       "pe": 22.61,
       "pb": 1.27,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:50+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:50+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7491,7 +7491,7 @@
       "floatMarketCapLocalYi": 907.16,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -7499,7 +7499,7 @@
       "dailyChangePct": 2.67,
       "valuationGapPct": 77.03,
       "summary": "低于计划区间；当日涨跌 +2.67%；合理中枢位于现价上方 77.03%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7574,12 +7574,12 @@
     "conclusion": "黄灯（2维命中），成熟期阶段，等特高压交付信号",
     "price": 25.73,
     "marketCap": 262.08,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥22.08–29.59",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥34.14）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 34.14,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 25.67,
@@ -7594,8 +7594,8 @@
       "pe": 30.24,
       "pb": 2.11,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7608,7 +7608,7 @@
       "floatMarketCapLocalYi": 261.18,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -7616,7 +7616,7 @@
       "dailyChangePct": 0.23,
       "valuationGapPct": 32.69,
       "summary": "位于计划区间；当日涨跌 +0.23%；合理中枢位于现价上方 32.69%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7625,7 +7625,7 @@
     "code": "002222",
     "price": 51.84,
     "marketCap": 243.78,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "深市主板",
     "sector": "非线性光学晶体",
     "layer": "L1",
@@ -7698,7 +7698,7 @@
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥39.06）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 39.06,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 51.06,
@@ -7713,8 +7713,8 @@
       "pe": 63.34,
       "pb": 12.23,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7727,7 +7727,7 @@
       "floatMarketCapLocalYi": 242.69,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -7735,7 +7735,7 @@
       "dailyChangePct": 1.53,
       "valuationGapPct": -24.65,
       "summary": "高于计划区间；当日涨跌 +1.53%；合理中枢位于现价下方 24.65%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7810,12 +7810,12 @@
     "conclusion": "稳健成长型绿灯标的，适合底仓配置，确定性高但弹性有限。",
     "price": 25.31,
     "marketCap": 2032.8,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥23.4–29.28",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥29.28）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 29.28,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 25.16,
@@ -7830,8 +7830,8 @@
       "pe": 24.39,
       "pb": 3.87,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:50+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:50+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7844,7 +7844,7 @@
       "floatMarketCapLocalYi": 2026.87,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -7852,7 +7852,7 @@
       "dailyChangePct": 0.6,
       "valuationGapPct": 15.69,
       "summary": "位于计划区间；当日涨跌 +0.60%；合理中枢位于现价上方 15.69%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -7927,12 +7927,12 @@
     "conclusion": "高景气算力基建绿灯标的，成长性与确定性兼具，注意整体毛利波动。",
     "price": 45.6,
     "marketCap": 748.32,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥58.32–64.8",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥64.8）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 64.8,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 43.85,
@@ -7947,8 +7947,8 @@
       "pe": 34.83,
       "pb": 5.19,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:14:51+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -7961,7 +7961,7 @@
       "floatMarketCapLocalYi": 746.12,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -7969,7 +7969,7 @@
       "dailyChangePct": 3.99,
       "valuationGapPct": 42.11,
       "summary": "低于计划区间；当日涨跌 +3.99%；合理中枢位于现价上方 42.11%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8046,12 +8046,12 @@
     "conclusion": "高增但护城河存疑的绿灯标的，仓位上限收紧至15%，重点跟踪算力服务纯度。",
     "price": 106.5,
     "marketCap": 521.17,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（1伪护城河），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 104.2,
@@ -8066,8 +8066,8 @@
       "pe": 14.77,
       "pb": 7.17,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:30+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:30+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8080,7 +8080,7 @@
       "floatMarketCapLocalYi": 516.41,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8088,7 +8088,7 @@
       "dailyChangePct": 2.21,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +2.21%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8166,12 +8166,12 @@
     "conclusion": "AI代工核心但护城河薄、客户集中，绿灯评分下须严控15%上限并设转单止损。",
     "price": 35.58,
     "marketCap": 7060.53,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（1伪护城河、5客户依赖），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 35.19,
@@ -8186,8 +8186,8 @@
       "pe": 13.28,
       "pb": 3.7,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:54+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:54+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8200,7 +8200,7 @@
       "floatMarketCapLocalYi": 7060.53,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8208,7 +8208,7 @@
       "dailyChangePct": 1.11,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +1.11%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8286,12 +8286,12 @@
     "conclusion": "黄灯且触发虚假繁荣红线，仅适合小仓事件驱动，严禁逆势补仓。",
     "price": 46.58,
     "marketCap": 684.02,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（2虚假繁荣、1伪护城河），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 44.74,
@@ -8306,8 +8306,8 @@
       "pe": 14.07,
       "pb": 2.68,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:15:00+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8320,7 +8320,7 @@
       "floatMarketCapLocalYi": 683.29,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8328,7 +8328,7 @@
       "dailyChangePct": 4.11,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +4.11%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8405,12 +8405,12 @@
     "conclusion": "平台型绿灯但苹果依赖红线突出，15%上限+地缘止损不可省略。",
     "price": 48.94,
     "marketCap": 3791.49,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（5客户依赖），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 46.54,
@@ -8425,8 +8425,8 @@
       "pe": 20.9,
       "pb": 3.17,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:30+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:30+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8439,7 +8439,7 @@
       "floatMarketCapLocalYi": 3589.31,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8447,7 +8447,7 @@
       "dailyChangePct": 5.16,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +5.16%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8524,12 +8524,12 @@
     "conclusion": "黄灯+伪护城河警示，转型逻辑待订单验证，仅小仓。",
     "price": 10.82,
     "marketCap": 884.67,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（1伪护城河），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 10.57,
@@ -8544,8 +8544,8 @@
       "pe": 39.09,
       "pb": 2.73,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:15:00+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8558,7 +8558,7 @@
       "floatMarketCapLocalYi": 785.09,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8566,7 +8566,7 @@
       "dailyChangePct": 2.37,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +2.37%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8643,12 +8643,12 @@
     "conclusion": "黄灯+伪护城河，机器人概念弹性大但确定性低，小仓博弈。",
     "price": 28.96,
     "marketCap": 394.25,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（1伪护城河），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 24.73,
@@ -8663,8 +8663,8 @@
       "pe": 621.48,
       "pb": 4.67,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:42+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:42+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8677,7 +8677,7 @@
       "floatMarketCapLocalYi": 393.1,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8685,7 +8685,7 @@
       "dailyChangePct": 17.1,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +17.10%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8762,12 +8762,12 @@
     "conclusion": "高弹性绿灯但客户集中红线突出，15%上限+腾讯履约跟踪为核心。",
     "price": 45.32,
     "marketCap": 166.2,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（5客户依赖），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 44.7,
@@ -8782,8 +8782,8 @@
       "pe": 15.87,
       "pb": 5.96,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:56+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:56+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8796,7 +8796,7 @@
       "floatMarketCapLocalYi": 164.1,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8804,7 +8804,7 @@
       "dailyChangePct": 1.39,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +1.39%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8881,12 +8881,12 @@
     "conclusion": "黄灯，汽零底色+机器人期权，特斯拉依赖与客户集中需重点跟踪。",
     "price": 51.23,
     "marketCap": 890.29,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（5客户依赖），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 48.1,
@@ -8901,8 +8901,8 @@
       "pe": 35.98,
       "pb": 3.6,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:58+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:58+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -8915,7 +8915,7 @@
       "floatMarketCapLocalYi": 890.29,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -8923,7 +8923,7 @@
       "dailyChangePct": 6.51,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +6.51%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -8998,12 +8998,12 @@
     "conclusion": "具技术壁垒的绿灯标的，机器人+新能源双主线，适合作为精密制造中优先配置。",
     "price": 58.89,
     "marketCap": 500.56,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥36.76–40.84",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥40.84）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 40.84,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 55.06,
@@ -9018,8 +9018,8 @@
       "pe": 39.01,
       "pb": 4.69,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:47:00+08:00",
-      "quoteAgeHours": -0.0,
+      "quoteTime": "2026-12-31T16:14:15+08:00",
+      "quoteAgeHours": 23.73,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9032,7 +9032,7 @@
       "floatMarketCapLocalYi": 445.78,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -9040,7 +9040,7 @@
       "dailyChangePct": 6.96,
       "valuationGapPct": -30.65,
       "summary": "高于计划区间；当日涨跌 +6.96%；合理中枢位于现价下方 30.65%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9115,12 +9115,12 @@
     "conclusion": "黄灯小市值标的，半导体设备壁垒真实但短期承压，仅小仓等待拐点。",
     "price": 51.49,
     "marketCap": 73.55,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥51.27–59.4",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥62.53）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 62.53,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 49.03,
@@ -9135,8 +9135,8 @@
       "pe": 65.92,
       "pb": 3.46,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:57+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:57+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9149,7 +9149,7 @@
       "floatMarketCapLocalYi": 49.93,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "区间内",
@@ -9157,7 +9157,7 @@
       "dailyChangePct": 5.02,
       "valuationGapPct": 21.44,
       "summary": "位于计划区间；当日涨跌 +5.02%；合理中枢位于现价上方 21.44%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9232,12 +9232,12 @@
     "conclusion": "黄灯元件龙头，毛利短期承压但AI/车规主线清晰，待修复信号加仓。",
     "price": 34.32,
     "marketCap": 276.73,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥46.39–53.74",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥56.57）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 56.57,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 33.75,
@@ -9252,8 +9252,8 @@
       "pe": 26.35,
       "pb": 3.94,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9266,7 +9266,7 @@
       "floatMarketCapLocalYi": 263.01,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -9274,7 +9274,7 @@
       "dailyChangePct": 1.69,
       "valuationGapPct": 64.83,
       "summary": "低于计划区间；当日涨跌 +1.69%；合理中枢位于现价上方 64.83%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9349,12 +9349,12 @@
     "conclusion": "高确定性绿灯龙头，适合底仓，关注Q1现金流异常是否为季节性。",
     "price": 111.36,
     "marketCap": 250.56,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥132.12–157.3",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥157.3）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 157.3,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 111.71,
@@ -9369,8 +9369,8 @@
       "pe": 20.3,
       "pb": 3.89,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:43+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:43+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9383,7 +9383,7 @@
       "floatMarketCapLocalYi": 250.56,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -9391,7 +9391,7 @@
       "dailyChangePct": -0.31,
       "valuationGapPct": 41.25,
       "summary": "低于计划区间；当日涨跌 -0.31%；合理中枢位于现价上方 41.25%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9468,12 +9468,12 @@
     "conclusion": "最纯谐波减速器龙头，技术壁垒与产业地位无可争议，但当前估值透支(PEG≈5.8)，按系统纪律列为控仓观望，等回调至合理中枢再狙击。",
     "price": 324.81,
     "marketCap": 595.47,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（3估值透支），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 305.5,
@@ -9488,8 +9488,8 @@
       "pe": 389.76,
       "pb": 16.46,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:57+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:57+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9502,7 +9502,7 @@
       "floatMarketCapLocalYi": 595.47,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -9510,7 +9510,7 @@
       "dailyChangePct": 6.32,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +6.32%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9587,12 +9587,12 @@
     "conclusion": "灵巧手电机最纯标的之一，先发壁垒真实，但当前估值透支(PEG≈6.0)，列控仓观望，等回调。",
     "price": 62.09,
     "marketCap": 260.08,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（3估值透支），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 61.1,
@@ -9607,8 +9607,8 @@
       "pe": 233.28,
       "pb": 8.6,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:59+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:59+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9621,7 +9621,7 @@
       "floatMarketCapLocalYi": 260.08,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -9629,7 +9629,7 @@
       "dailyChangePct": 1.62,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +1.62%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9704,12 +9704,12 @@
     "conclusion": "传感器龙头+机器人六维力先发，壁垒真实、毛利高，估值临界(PEG≈2.47)未触红线，适合等回调至¥25附近底仓。",
     "price": 60.64,
     "marketCap": 170.63,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥25.52–28.35",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥28.35）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 28.35,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 58.92,
@@ -9724,8 +9724,8 @@
       "pe": 53.42,
       "pb": 5.86,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9738,7 +9738,7 @@
       "floatMarketCapLocalYi": 170.3,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -9746,7 +9746,7 @@
       "dailyChangePct": 2.92,
       "valuationGapPct": -53.25,
       "summary": "高于计划区间；当日涨跌 +2.92%；合理中枢位于现价下方 53.25%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9823,12 +9823,12 @@
     "conclusion": "全品类减速器领先+人形机器人关节卡位，产业逻辑正，但估值严重透支(PEG≈9.4)，列控仓观望，等回调。",
     "price": 58.45,
     "marketCap": 114.87,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "控仓观望",
     "sniperNote": "触发红线（3估值透支），不计狙击价，仅观察/减仓",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 57.03,
@@ -9843,8 +9843,8 @@
       "pe": 200.1,
       "pb": 9.45,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:27+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:27+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9857,7 +9857,7 @@
       "floatMarketCapLocalYi": 114.87,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "控仓观察",
@@ -9865,7 +9865,7 @@
       "dailyChangePct": 2.49,
       "valuationGapPct": null,
       "summary": "触发红线；当日涨跌 +2.49%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -9940,12 +9940,12 @@
     "conclusion": "微特电机头部+机器人新品批量交付，壁垒真实、估值合理偏高(PEG≈1.8)，黄灯小仓等回调至¥14附近。",
     "price": 21.61,
     "marketCap": 125.61,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "¥13.82–16.01",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 ¥16.85）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪",
     "fairValue": 16.85,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 20.97,
@@ -9960,8 +9960,8 @@
       "pe": 74.29,
       "pb": 3.55,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -9974,7 +9974,7 @@
       "floatMarketCapLocalYi": 125.54,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "谨慎追高",
@@ -9982,7 +9982,7 @@
       "dailyChangePct": 3.05,
       "valuationGapPct": -22.03,
       "summary": "高于计划区间；当日涨跌 +3.05%；合理中枢位于现价下方 22.03%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10056,13 +10056,13 @@
     },
     "conclusion": "L2生态平台层，云+AI商业化加速进入验证期，五维全中绿灯，适合波段操作非底仓",
     "price": 81.4,
-    "marketCap": 13773.35,
-    "asOf": "2026-12-31 15:46",
+    "marketCap": 13779.67,
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "HK$120.09–160.94",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 HK$185.7）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪（港股，单位为港元）",
     "fairValue": 185.7,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 81.6,
@@ -10078,7 +10078,7 @@
       "pb": 1.18,
       "currency": "HKD",
       "quoteTime": "2026-12-31T11:59:59+08:00",
-      "quoteAgeHours": 3.78,
+      "quoteAgeHours": 27.97,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10090,8 +10090,8 @@
       "marketCapLocalYi": 16211.7551,
       "floatMarketCapLocalYi": 16211.7551,
       "marketCapAccepted": true,
-      "fxRateApplied": 0.84959,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "fxRateApplied": 0.84998,
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -10099,7 +10099,7 @@
       "dailyChangePct": -0.25,
       "valuationGapPct": 128.13,
       "summary": "低于计划区间；当日涨跌 -0.25%；合理中枢位于现价上方 128.13%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10173,13 +10173,13 @@
     },
     "conclusion": "L2生态平台层，AI全面赋能核心业务，现金流健康，五维全中绿灯，波段操作",
     "price": 350.6,
-    "marketCap": 27077.7,
-    "asOf": "2026-12-31 15:46",
+    "marketCap": 27090.13,
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "HK$464.44–622.44",
     "sniperNote": "建仓区间（一致预期EPS×目标PEG1.2×增速推算合理中枢 HK$718.2）：下限=底仓触发价，上限=右侧加仓确认价；跌破下限不左侧摊平，待证伪（港股，单位为港元）",
     "fairValue": 718.2,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 352.8,
@@ -10195,7 +10195,7 @@
       "pb": 2.26,
       "currency": "HKD",
       "quoteTime": "2026-12-31T11:59:59+08:00",
-      "quoteAgeHours": 3.78,
+      "quoteAgeHours": 27.97,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10207,8 +10207,8 @@
       "marketCapLocalYi": 31871.4968,
       "floatMarketCapLocalYi": 31871.4968,
       "marketCapAccepted": true,
-      "fxRateApplied": 0.84959,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "fxRateApplied": 0.84998,
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "等待确认",
@@ -10216,7 +10216,7 @@
       "dailyChangePct": -0.62,
       "valuationGapPct": 104.85,
       "summary": "低于计划区间；当日涨跌 -0.62%；合理中枢位于现价上方 104.85%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10291,12 +10291,12 @@
     "conclusion": "非狙击(动力电池)，全球龙头但按纪律本应出局，用户要求保留；机械打分4命中绿灯，需关注毛利率环比承压与技术颠覆风险",
     "price": 214.77,
     "marketCap": 9937.94,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "—（非狙击区）",
     "sniperNote": "保留观察，不在狙击靶区，不给狙击价",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 215.85,
@@ -10311,8 +10311,8 @@
       "pe": 11.33,
       "pb": 2.57,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10325,7 +10325,7 @@
       "floatMarketCapLocalYi": 9150.53,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -10333,7 +10333,7 @@
       "dailyChangePct": -0.5,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 -0.50%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10408,12 +10408,12 @@
     "conclusion": "非狙击(光伏逆变器)，Q1高基数+汇兑致利润承压但环比修复，用户要求保留；机械打分4命中绿灯，需警惕行业产能过剩与海外政策风险",
     "price": 63.66,
     "marketCap": 1319.81,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "—（非狙击区）",
     "sniperNote": "保留观察，不在狙击靶区，不给狙击价",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 62.2,
@@ -10428,8 +10428,8 @@
       "pe": 16.14,
       "pb": 2.67,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:30+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:30+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10442,7 +10442,7 @@
       "floatMarketCapLocalYi": 1010.58,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -10450,7 +10450,7 @@
       "dailyChangePct": 2.35,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 +2.35%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10459,7 +10459,7 @@
     "code": "688503",
     "price": 36.11,
     "marketCap": 87.4,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "科创板",
     "sector": "光伏银浆",
     "layer": "非狙击",
@@ -10534,7 +10534,7 @@
     "sniperNote": "保留观察，不在狙击靶区，不给狙击价",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 35.55,
@@ -10549,8 +10549,8 @@
       "pe": 45.27,
       "pb": 1.77,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:40+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:40+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10563,7 +10563,7 @@
       "floatMarketCapLocalYi": 87.4,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -10571,7 +10571,7 @@
       "dailyChangePct": 1.58,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 +1.58%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10580,7 +10580,7 @@
     "code": "002957",
     "price": 21.43,
     "marketCap": 90.12,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "exchange": "深市主板",
     "sector": "锂电设备+工业自动化",
     "layer": "非狙击",
@@ -10655,7 +10655,7 @@
     "sniperNote": "保留观察，不在狙击靶区，不给狙击价",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 21.16,
@@ -10670,8 +10670,8 @@
       "pe": 32.46,
       "pb": 2.66,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10684,7 +10684,7 @@
       "floatMarketCapLocalYi": 89.94,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -10692,7 +10692,7 @@
       "dailyChangePct": 1.28,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 +1.28%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10767,12 +10767,12 @@
     "conclusion": "黄灯。两维命中，储能国内见顶+海外未现突破；按系统约定归'非狙击'分类，灯色保留以观察。",
     "price": 7.23,
     "marketCap": 56.59,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "—（非狙击区）",
     "sniperNote": "保留观察，不在狙击靶区，不给狙击价",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 7.01,
@@ -10787,8 +10787,8 @@
       "pe": 31.53,
       "pb": 2.04,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:45+08:00",
-      "quoteAgeHours": 0.0,
+      "quoteTime": "2026-12-31T16:14:45+08:00",
+      "quoteAgeHours": 23.72,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10801,7 +10801,7 @@
       "floatMarketCapLocalYi": 55.01,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -10809,7 +10809,7 @@
       "dailyChangePct": 3.14,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 +3.14%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   },
@@ -10884,12 +10884,12 @@
     "conclusion": "黄灯。两维命中，锗价反弹驱动但周期性强；按系统约定归'非狙击'（资源股）。",
     "price": 61.35,
     "marketCap": 400.69,
-    "asOf": "2026-12-31 15:46",
+    "asOf": "2027-01-01 15:57",
     "sniperPrice": "—（非狙击区）",
     "sniperNote": "保留观察，不在狙击靶区，不给狙击价",
     "fairValue": null,
     "analysisAsOf": "2026-08-07",
-    "quoteUpdatedAt": "2026-12-31T15:46:59+08:00",
+    "quoteUpdatedAt": "2027-01-01T15:57:55+08:00",
     "quoteProvider": "腾讯行情",
     "market": {
       "previousClose": 59.81,
@@ -10904,8 +10904,8 @@
       "pe": 225.11,
       "pb": 24.58,
       "currency": "CNY",
-      "quoteTime": "2026-12-31T15:46:21+08:00",
-      "quoteAgeHours": 0.01,
+      "quoteTime": "2026-12-31T16:14:21+08:00",
+      "quoteAgeHours": 23.73,
       "stale": false,
       "provider": "腾讯行情",
       "validationStatus": "single-source",
@@ -10918,7 +10918,7 @@
       "floatMarketCapLocalYi": 400.62,
       "marketCapAccepted": true,
       "fxRateApplied": 1.0,
-      "updatedAt": "2026-12-31T15:46:59+08:00"
+      "updatedAt": "2027-01-01T15:57:55+08:00"
     },
     "autoAnalysis": {
       "signal": "观察",
@@ -10926,7 +10926,7 @@
       "dailyChangePct": 2.57,
       "valuationGapPct": null,
       "summary": "不在自动狙击区；当日涨跌 +2.57%；当前为单一行情源，交易前需用券商复核",
-      "generatedAt": "2026-12-31T15:46:59+08:00",
+      "generatedAt": "2027-01-01T15:57:55+08:00",
       "basis": "实时/收盘行情、原研究狙击区间与合理中枢；不自动改写基本面评分"
     }
   }
